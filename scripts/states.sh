@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # states.sh <utah|new-hampshire>: every comparison for one state, then build times
-# The compared tiles are built with one thread, because only those builds are reproducible.
+# The compared tiles are built with one thread, so that thread timing can't cause a difference.
 set -uo pipefail
 . "$(dirname "$0")/config.sh"
 name=$1 pbf=$W/data/$1-261221.osm.pbf failed=0
@@ -22,11 +22,13 @@ check bash "$S/tiles.sh" base "$pbf" "$W/t_again"
 for i in 1 2; do THREADS=0 check bash "$S/tiles.sh" base "$pbf" "$W/t_all$i"; done
 { echo "upstream twice, one thread"; compare "$W/t_base" "$W/t_again"
   echo "upstream twice, all threads"; compare "$W/t_all1" "$W/t_all2"; } | grep -v "other bytes" | tee "$OUT/$name-repeat.txt"
+check test "$(grep -c "outside the bike network fields: 0$" "$OUT/$name-repeat.txt")" = 2
 if [ "$name" = utah ]; then
-  # the comparison has to notice a changed speed, a changed byte in a tile without edges and a lost flag
+  # the comparison has to notice a changed speed, a changed byte in a tile without edges, changed modes
+  # of a restriction and a lost flag
   cp -r "$W/t_base" "$W/t_tampered"; side_env base; check "$W/compare_tiles" --tamper "$W/t_tampered"
   compare "$W/t_base" "$W/t_tampered" | tee "$OUT/$name-self-test.txt"
-  check grep -q "outside the bike network fields: 2$" "$OUT/$name-self-test.txt"
+  check grep -q "outside the bike network fields: 3$" "$OUT/$name-self-test.txt"
   check grep -q "edges that lost a network: 1$" "$OUT/$name-self-test.txt"
 fi
 rm -rf "$W"/t_*

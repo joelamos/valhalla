@@ -2,8 +2,10 @@
 //
 // Compares two tile sets byte by byte. The bike network of every edge is read first, then the two
 // fields that hold it (DirectedEdge::bike_network_ and EdgeInfo's bike_network_) are set to 0 in
-// memory together with the checksum and creation date in the header. All other bytes have to match.
+// memory together with the checksum and creation date in the header. So are the bits of complex
+// restrictions that Valhalla never sets, see blank_undefined. All other bytes have to match.
 // Edges with a different bike network are written to changed.csv.
+#include "baldr/complexrestriction.h"
 #include "baldr/graphtile.h"
 #include "baldr/tilehierarchy.h"
 
@@ -13,6 +15,7 @@
 #include <iostream>
 #include <map>
 #include <set>
+#include <stdexcept>
 #include <vector>
 
 using namespace valhalla::baldr;
@@ -36,6 +39,30 @@ size_t edges_offset(const GraphTileHeader* header) {
          header->transitioncount() * sizeof(NodeTransition);
 }
 
+// The constructor of ComplexRestriction doesn't initialize the spare bits and the date and time fields.
+// Without a date restriction (has_dt 0) nothing sets or reads them, and the tile gets whatever was in
+// memory. Two builds with the same program differ there, so set only those bits to 0.
+void blank_undefined(std::vector<char>& bytes) {
+  const auto* header = reinterpret_cast<const GraphTileHeader*>(bytes.data());
+  size_t at = header->complex_restriction_forward_offset();
+  while (at != 0 && at < header->edgeinfo_offset()) {
+    const auto* restriction = reinterpret_cast<const ComplexRestriction*>(bytes.data() + at);
+    const size_t size = restriction->SizeOf();
+    uint64_t words[3];
+    std::memcpy(words, bytes.data() + at, sizeof(words));
+    words[2] &= (1ull << 47) - 1; // spare_
+    if (!restriction->has_dt()) {
+      words[0] &= (1ull << 47) - 1;               // begin day, month, week and hours
+      words[1] &= (1ull << 46) - 1;               // date type, end day, month, week and hours
+      words[2] &= ~(((1ull << 19) - 1) << 21);    // day of week, begin and end minutes
+    }
+    std::memcpy(bytes.data() + at, words, sizeof(words));
+    at += size;
+  }
+  if (at != header->edgeinfo_offset() && header->complex_restriction_forward_offset() != 0)
+    throw std::runtime_error("complex restrictions don't end where the edge infos start");
+}
+
 // returns the bike network of each edge and blanks the fields that are allowed to differ
 std::vector<EdgeNet> take_networks(const fs::path& dir, const GraphId& id, std::vector<char>& bytes) {
   std::vector<EdgeNet> out;
@@ -57,16 +84,17 @@ std::vector<EdgeNet> take_networks(const fs::path& dir, const GraphId& id, std::
     word &= ~(0xFu << 12);
     std::memcpy(bytes.data() + at + 4, &word, 4);
   }
+  blank_undefined(bytes);
   auto* raw = reinterpret_cast<GraphTileHeader*>(bytes.data());
   raw->set_date_created(0);
   raw->set_raw_checksum(0);
   return out;
 }
 
-// Change three things in a tile set, for the self test: the speed of one edge, the bike network flag
-// of another edge and the last byte of a tile without edges.
+// Change four things in different tiles, for the self test: the speed of one edge, the bike network flag
+// of another edge, the last byte of a tile without edges and the modes of a complex restriction.
 int tamper(const fs::path& dir) {
-  bool speed = false, flag = false, empty = false;
+  bool speed = false, flag = false, empty = false, modes = false;
   for (const auto& e : fs::recursive_directory_iterator(dir)) {
     if (e.path().extension() != ".gph")
       continue;
@@ -80,6 +108,9 @@ int tamper(const fs::path& dir) {
     } else if (!speed && count > 0) {
       edges[count / 2].set_speed(edges[count / 2].speed() + 1);
       speed = true;
+    } else if (!modes && header->complex_restriction_forward_offset() < header->edgeinfo_offset()) {
+      bytes[header->complex_restriction_forward_offset() + 16] ^= 1 << 4; // lowest bit of modes_
+      modes = true;
     } else if (!flag) {
       for (uint32_t i = 0; i < count && !flag; ++i)
         if (edges[i].bike_network()) {
@@ -93,7 +124,7 @@ int tamper(const fs::path& dir) {
     }
     std::ofstream(e.path(), std::ios::binary).write(bytes.data(), bytes.size());
   }
-  return !(speed && flag && empty);
+  return !(speed && flag && empty && modes);
 }
 
 int main(int argc, char** argv) {
@@ -118,7 +149,6 @@ int main(int argc, char** argv) {
   uint64_t other_tiles = 0, touched_tiles = 0, flag_vs_mask_a = 0, flag_vs_mask_b = 0, no_edges = 0;
   std::map<std::pair<uint32_t, uint32_t>, uint64_t> transitions;
   for (const auto& f : files_a) {
-    
     auto bytes_a = read(a / f), bytes_b = read(b / f);
     const GraphId id = reinterpret_cast<const GraphTileHeader*>(bytes_a.data())->graphid();
     bytes_total += bytes_a.size();

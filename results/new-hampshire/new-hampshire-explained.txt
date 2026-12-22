@@ -1,0 +1,38 @@
+route and network values of the relations with a list:
+     22 route=hiking;mtb network=lwn;lcn
+      3 route=bicycle;hiking network=lwn
+      2 route=hiking;mtb network=lwn
+      1 route=foot;bicycle network=rcn;rwn
+      1 route=bicycle;hiking network=lcn
+relations with a list that give a bike network: 26 of 29
+changed shortcut edges: 0, 0 of them lost a network
+changed ways: 134, not in such a relation: 0
+changed edges with another result than the tags call for: 0
+member ways without a change: 0, 0 of them already had these networks from single-value relations
+changed ways that share an id with a node or relation member: 0
+   (7300836, 'Concord - Lake Sunapee Rail Trail', 'foot;bicycle', 'rcn;rwn', 2, 21)
+   (11687986, 'Bobcat Trail', 'hiking;mtb', 'lwn', 8, 1)
+   (11687987, 'Chipmunk Trail', 'hiking;mtb', 'lwn;lcn', 8, 6)
+   (11687988, 'Broken Boulder Trail', 'hiking;mtb', 'lwn;lcn', 8, 6)
+   (11687989, 'Hall Mountain Marsh Trail', 'hiking;mtb', 'lwn', 8, 3)
+   (11687991, 'Bear Hill Trail', 'hiking;mtb', 'lwn;lcn', 8, 5)
+   (13014127, 'Knowlton Trail', 'hiking;mtb', 'lwn;lcn', 8, 1)
+   (13124672, "Alp d'Huez Trail", 'hiking;mtb', 'lwn;lcn', 8, 1)
+   (13124673, 'Bear Brook Lower Trail', 'hiking;mtb', 'lwn;lcn', 8, 1)
+   (13124674, 'Bear Brook Upper Trail', 'hiking;mtb', 'lwn;lcn', 8, 2)
+   (13124677, 'Camp Trail', 'hiking;mtb', 'lwn;lcn', 8, 10)
+   (13124678, 'Carr Ridge Trail', 'hiking;mtb', 'lwn;lcn', 8, 2)
+   (13124905, 'Deer Trail', 'hiking;mtb', 'lwn;lcn', 8, 1)
+   (13124906, 'Down and Back Trail', 'hiking;mtb', 'lwn;lcn', 8, 1)
+   (13124907, 'Ferret Trail', 'hiking;mtb', 'lwn;lcn', 8, 4)
+   (13124911, 'Hemlock Trail', 'hiking;mtb', 'lwn;lcn', 8, 8)
+   (13124913, 'Lane Trail', 'hiking;mtb', 'lwn;lcn', 8, 3)
+   (13125074, 'Little Bear Trail', 'hiking;mtb', 'lwn;lcn', 8, 5)
+   (13125079, 'One-Mile Trail', 'hiking;mtb', 'lwn;lcn', 8, 6)
+   (13125080, 'Old South Road', 'hiking;mtb', 'lwn;lcn', 8, 5)
+   (13125081, 'Pitch Pine Trail', 'hiking;mtb', 'lwn;lcn', 8, 10)
+   (13125082, 'Salt Lick Trail', 'hiking;mtb', 'lwn;lcn', 8, 5)
+   (13125083, 'Sentinel Pine Trail', 'hiking;mtb', 'lwn;lcn', 8, 5)
+   (13125086, 'Wild Cat', 'hiking;mtb', 'lwn;lcn', 8, 3)
+   (13125111, 'Porcupine', 'hiking;mtb', 'lwn;lcn', 8, 1)
+   (17155052, 'Jolly Rand Trail', 'bicycle;hiking', 'lcn', 4, 21)

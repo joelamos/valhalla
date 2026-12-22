@@ -30,3 +30,5 @@ if cheaper:
     cut = sorted(100 * (1 - y["cost"] / x["cost"]) for _, x, y in cheaper)
     print(f"cost reduction where lower: median {cut[len(cut)//2]:.2f} %, max {cut[-1]:.2f} %")
 json.dump([{"locations": r, "a": x, "b": y} for r, x, y in moved], open(out, "w"))
+for r, x, y in dearer:
+    print("higher cost:", json.dumps({"locations": r, "a": x, "b": y}))

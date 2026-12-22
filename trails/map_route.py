@@ -34,6 +34,8 @@ xs, ys = zip(*a, *b)
 k = math.cos(math.radians(sum(ys) / len(ys)))
 pad = 0.12 * max((max(xs) - min(xs)) * k, max(ys) - min(ys))
 x0, x1, y0, y1 = min(xs) - pad / k, max(xs) + pad / k, min(ys) - pad, max(ys) + pad
+extra = max(0, (y1 - y0) / 1.2 / k - (x1 - x0)) / 2  # not taller than 1.2 times the width
+x0, x1 = x0 - extra, x1 + extra
 
 trail_ways = {m.ref for r in osmium.FileProcessor(pbf, osmium.osm.RELATION) if r.id == rel_id
               for m in r.members if m.type == "w"}
@@ -77,6 +79,7 @@ bar = next(m for m in (5000, 2000, 1000, 500, 200, 100) if m < 0.35 * (x1 - x0) 
 bx = x1 - 0.03 * (x1 - x0); by = y0 + 0.03 * (y1 - y0)
 ax.plot([bx - bar / 111320 / k, bx], [by, by], color=TEXT, lw=2, zorder=8)
 ax.text(bx - bar / 111320 / k / 2, by + 0.012 * (y1 - y0), f"{bar} m", ha="center", color=TEXT, fontsize=9, zorder=8)
-ax.text(1, -0.015, "© OpenStreetMap contributors, ODbL", transform=ax.transAxes, ha="right", va="top", color=MUTED, fontsize=8)
+ax.text(0.01, 0.01, "© OpenStreetMap contributors, ODbL", transform=ax.transAxes, color=MUTED, fontsize=8, zorder=8,
+        bbox={"boxstyle": "round,pad=0.2", "fc": "white", "ec": "none", "alpha": 0.85})
 fig.savefig(out, bbox_inches="tight", facecolor="white")
 print(out, case["a"]["cost"], case["b"]["cost"], len(trail), "trail ways on the map")
