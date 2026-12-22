@@ -11,8 +11,16 @@ env:
   BINARIES_RUN: 51042676553
 jobs:
   repeat:
+    name: ${{ matrix.name }}
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: repeat-one-thread, args: utah 1 }
+          - { name: repeat-all-threads, args: utah 0 }
+          - { name: repeat-bytes, args: bytes }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/cache/restore@v4
@@ -25,7 +33,7 @@ jobs:
           sudo apt-get install -y -q time jq osmium-tool > /dev/null
           pip install -q --break-system-packages osmium==4.4.0
           tar -C $W -xzf bin/binaries.tgz
-      - run: OUT=$PWD/out bash repeat/repeat.sh
+      - run: OUT=$PWD/out bash repeat/repeat.sh ${{ matrix.args }}
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: repeat, path: out }
+        with: { name: "${{ matrix.name }}", path: out }
