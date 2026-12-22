@@ -1,0 +1,18 @@
+upstream twice, one thread
+tiles: 496 (306141960 bytes), 12 of them without edges
+tiles with any difference outside the bike network fields: 15
+tiles with a changed bike network: 0
+directed edges: 3506766
+in a bike network: 32996 -> 32996
+edges with a changed bike network: 0
+edges that lost a network: 0
+edges where flag and mask disagree: 2734 -> 2734
+upstream twice, all threads
+tiles: 496 (306141960 bytes), 12 of them without edges
+tiles with any difference outside the bike network fields: 16
+tiles with a changed bike network: 0
+directed edges: 3506766
+in a bike network: 32996 -> 32996
+edges with a changed bike network: 0
+edges that lost a network: 0
+edges where flag and mask disagree: 2734 -> 2734

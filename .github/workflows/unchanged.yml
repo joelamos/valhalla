@@ -1,0 +1,25 @@
+name: ways without a change
+on:
+  push:
+    branches: [multi-value-routes-evidence]
+    paths: [unchanged/**, .github/workflows/unchanged.yml]
+permissions:
+  contents: read
+env:
+  W: /home/runner/work-valhalla
+jobs:
+  unchanged:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/cache/restore@v4
+        with: { path: /home/runner/work-valhalla/data, key: extracts-261221, fail-on-cache-miss: true }
+      - run: pip install -q --break-system-packages osmium==4.4.0
+      - run: |
+          set -o pipefail; mkdir out
+          for n in germany utah new-hampshire; do
+            echo "== $n"; python3 unchanged/unchanged.py $W/data/$n-261221.osm.pbf results/$n/$n-changed.csv; done | tee out/unchanged.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: unchanged, path: out }

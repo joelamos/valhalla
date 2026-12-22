@@ -1,0 +1,31 @@
+route and network values of the relations with a list:
+     37 route=bicycle;foot network=None
+      6 route=hiking;mtb network=lwn
+      5 route=foot;mtb network=lwn
+      4 route=bicycle;foot;motorcycle;horse network=None
+      2 route=bicycle;foot network=lcn
+      1 route=bicycle;foot network=rcn;rwn
+      1 route=foot;bicycle network=lwn
+      1 route=hiking;mtb network=None
+      1 route=foot;bicycle network=None
+      1 route=bicycle;foot; network=None
+relations with a list that give a bike network: 14 of 59
+changed shortcut edges: 26, 0 of them lost a network
+changed ways: 628, not in such a relation: 0
+changed edges with another result than the tags call for: 0
+member ways without a change: 9, 8 of them already had these networks from single-value relations
+changed ways that share an id with a node or relation member: 0
+   (3393260, 'Red Canyon Rim Trail', 'hiking;mtb', 'lwn', 8, 4)
+   (9721663, 'Whiptail', 'bicycle;foot', 'lcn', 4, 27)
+   (10657432, 'Bonneville Shoreline Trail', 'bicycle;foot', 'rcn;rwn', 2, 572)
+   (11207094, 'SR-18 Bike Path', 'bicycle;foot', 'lcn', 4, 9)
+   (11277056, 'Pipeline Trail', 'foot;mtb', 'lwn', 8, 5)
+   (11277112, 'Cinch Trail', 'foot;mtb', 'lwn', 8, 2)
+   (11277113, 'Mule Shoe Trail', 'hiking;mtb', 'lwn', 8, 2)
+   (11277114, 'Mule Ear Trail', 'hiking;mtb', 'lwn', 8, 3)
+   (11277132, 'Connector Trail', 'foot;mtb', 'lwn', 8, 6)
+   (11277187, "Cutler's Twist", 'hiking;mtb', 'lwn', 8, 7)
+   (11277300, 'North River Trail', 'foot;mtb', 'lwn', 8, 4)
+   (11277322, 'Bicentennial Trail', 'hiking;mtb', 'lwn', 8, 4)
+   (11277323, 'Cutler Creek Trail', 'foot;mtb', 'lwn', 8, 2)
+   (11277331, 'Bicentennial Middle Trail', 'hiking;mtb', 'lwn', 8, 1)

@@ -1,0 +1,84 @@
+Running main() from /home/runner/work/valhalla/valhalla/src/third_party/googletest/googletest/src/gtest_main.cc
+[==========] Running 18 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 4 tests from SingleValues/BikeNetwork
+[ RUN      ] SingleValues/BikeNetwork.ListMatchesSeparateRelations/0
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] SingleValues/BikeNetwork.ListMatchesSeparateRelations/0 (198 ms)
+[ RUN      ] SingleValues/BikeNetwork.ListMatchesSeparateRelations/1
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] SingleValues/BikeNetwork.ListMatchesSeparateRelations/1 (169 ms)
+[ RUN      ] SingleValues/BikeNetwork.ListMatchesSeparateRelations/2
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] SingleValues/BikeNetwork.ListMatchesSeparateRelations/2 (170 ms)
+[ RUN      ] SingleValues/BikeNetwork.ListMatchesSeparateRelations/3
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] SingleValues/BikeNetwork.ListMatchesSeparateRelations/3 (170 ms)
+[----------] 4 tests from SingleValues/BikeNetwork (708 ms total)
+
+[----------] 14 tests from Lists/BikeNetwork
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/0
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/0 (169 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/1
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/1 (169 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/2
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/2 (169 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/3
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/3 (169 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/4
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/4 (170 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/5
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/5 (186 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/6
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/6 (170 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/7
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/7 (169 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/8
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/8 (169 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/9
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/9 (173 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/10
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/10 (169 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/11
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/11 (171 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/12
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/12 (170 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/13
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/13 (169 ms)
+[----------] 14 tests from Lists/BikeNetwork (2400 ms total)
+
+[----------] Global test environment tear-down
+[==========] 18 tests from 2 test suites ran. (3108 ms total)
+[  PASSED  ] 18 tests.
