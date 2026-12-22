@@ -10,3 +10,4 @@ osmium merge -O "$W/rest.osm.pbf" "$W/new.osm.pbf" -o "$W/split.osm.pbf"; rm "$W
 bash "$S/tiles.sh" base "$W/split.osm.pbf" "$W/t_split"; side_env base
 "$W/compare_tiles" "$W/t_split" "$W/t_patched" | tee -a "$OUT/$name-equivalence.txt"
 rm -rf "$W/split.osm.pbf" "$W/t_split"
+grep -q "outside the bike network fields: 0$" "$OUT/$name-equivalence.txt" && grep -q "edges with a changed bike network: 0$" "$OUT/$name-equivalence.txt"

@@ -42,18 +42,24 @@ for o in osmium.FileProcessor(sys.argv[1], osmium.osm.RELATION):
         for m in o.members:
             old[m.ref] |= mask
 rows = list(csv.DictReader(open(sys.argv[2])))
+# Shortcuts have way id 0. They copy the flag of the first edge they replace, and both directions share
+# the mask of the direction that was built first, so they can only be checked for losses here.
+shortcuts = [r for r in rows if r["way_id"] == "0"]
+rows = [r for r in rows if r["way_id"] != "0"]
 ways, bad = set(), []
 for r in rows:
     w, a, b = int(r["way_id"]), int(r["mask_a"]), int(r["mask_b"])
     ways.add(w)
     # a way can also have a network from its own tags, that part is in mask_a
-    if b != a | extra[w] or old[w] & ~a:
+    if b != a | extra[w] or old[w] & ~a or (b and r["flag_b"] != "1"):
         bad.append(r)
 gain = {w for w, m in extra.items() if m}
 print("route and network values of the relations with a list:")
 for (r, n), c in tag_pairs.most_common():
     print(f"  {c:5} route={r} network={n}")
 print(f"relations with a list that give a bike network: {len(relations)} of {sum(tag_pairs.values())}")
+print(f"changed shortcut edges: {len(shortcuts)}, "
+      f"{sum(bool(int(r['mask_a']) & ~int(r['mask_b'])) or r['flag_a'] > r['flag_b'] for r in shortcuts)} of them lost a network")
 print(f"changed ways: {len(ways)}, not in such a relation: {len([w for w in ways if w not in gain])}")
 print(f"changed edges with another result than the tags call for: {len(bad)}")
 rest = {w for w in gain - ways if w not in by_other_type}

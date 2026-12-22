@@ -44,10 +44,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: states, cmd: "states.sh" }
-          - { name: germany-1, cmd: "germany.sh base patched" }
-          - { name: germany-2, cmd: "germany.sh patched base" }
-          - { name: germany-split, cmd: "germany_split.sh" }
+          - { name: utah, cmd: "states.sh utah" }
+          - { name: new-hampshire, cmd: "states.sh new-hampshire" }
+          - { name: germany-compare, cmd: "germany.sh compare" }
+          - { name: germany-split, cmd: "germany.sh split" }
+          - { name: germany-time-1, cmd: "germany.sh time base" }
+          - { name: germany-time-2, cmd: "germany.sh time patched" }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/cache/restore@v4

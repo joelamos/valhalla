@@ -115,7 +115,7 @@ int main(int argc, char** argv) {
     return 1;
   }
   uint64_t bytes_total = 0, edges = 0, in_network_a = 0, in_network_b = 0, changed = 0, lost = 0;
-  uint64_t other_tiles = 0, touched_tiles = 0, flag_vs_mask = 0, no_edges = 0;
+  uint64_t other_tiles = 0, touched_tiles = 0, flag_vs_mask_a = 0, flag_vs_mask_b = 0, no_edges = 0;
   std::map<std::pair<uint32_t, uint32_t>, uint64_t> transitions;
   for (const auto& f : files_a) {
     
@@ -136,7 +136,8 @@ int main(int argc, char** argv) {
       ++edges;
       in_network_a += x.flag;
       in_network_b += y.flag;
-      flag_vs_mask += (y.flag != (y.mask != 0));
+      flag_vs_mask_a += (x.flag != (x.mask != 0));
+      flag_vs_mask_b += (y.flag != (y.mask != 0));
       if (x.flag != y.flag || x.mask != y.mask) {
         touched = true;
         ++changed;
@@ -156,7 +157,7 @@ int main(int argc, char** argv) {
             << "in a bike network: " << in_network_a << " -> " << in_network_b << "\n"
             << "edges with a changed bike network: " << changed << "\n"
             << "edges that lost a network: " << lost << "\n"
-            << "edges where flag and mask disagree (second set): " << flag_vs_mask << "\n";
+            << "edges where flag and mask disagree: " << flag_vs_mask_a << " -> " << flag_vs_mask_b << "\n";
   for (const auto& [t, n] : transitions)
     std::cout << "  mask " << t.first << " -> " << t.second << ": " << n << "\n";
   return 0;
