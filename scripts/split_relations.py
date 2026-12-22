@@ -3,7 +3,8 @@
 usage: split_relations.py in.osm.pbf new.osm.pbf ids.txt
 
 new.osm.pbf gets the separate relations, ids.txt the ids of the relations they replace. One relation
-per mode and per network of that mode. A mode without a network of its own keeps the first listed one.
+per mode and per network of that mode. A mode without a network of its own keeps the first listed one,
+and a value without any network, like ";", stays as it is.
 """
 import sys
 import osmium
@@ -29,9 +30,9 @@ if __name__ == "__main__":
     n = 0
     with osmium.SimpleWriter(new, overwrite=True) as out:
         for _, tags, members in found:
-            nets = tokens(tags.get("network"))
+            nets = tokens(tags.get("network")) or [tags.get("network")]
             for mode in tokens(tags["route"]):
-                for net in [x for x in nets if x in OWN.get(mode, ())] or nets[:1] or [None]:
+                for net in [x for x in nets if x in OWN.get(mode, ())] or nets[:1]:
                     t = {k: v for k, v in tags.items() if k != "network"} | {"route": mode}
                     if net:
                         t["network"] = net

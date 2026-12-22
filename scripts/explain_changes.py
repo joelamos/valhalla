@@ -26,7 +26,7 @@ for o in osmium.FileProcessor(sys.argv[1], osmium.osm.RELATION):
     if listed(t):
         mask = 0
         for m in tokens(t["route"]):
-            for n in tokens(t.get("network")):
+            for n in tokens(t.get("network")) or [t.get("network")]:
                 mask |= single(m, n)
         tag_pairs[(t["route"], t.get("network"))] += 1
         if mask:

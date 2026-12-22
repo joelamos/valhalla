@@ -7,7 +7,7 @@ permissions:
   contents: read
 env:
   W: /home/runner/work-valhalla
-  PATCHED: origin/multi-value-routes
+  PATCHED: 16c480db23a2572bc199de74cdf97745c0555718
 jobs:
   data:
     runs-on: ubuntu-24.04-arm

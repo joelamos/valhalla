@@ -13,14 +13,15 @@ Both sides are built from one build tree with the same flags. Only the files of 
 
 ## Two real trails
 
-`/locate` for every member way, and 3,000 random bicycle routes of up to 8 km near each trail ([trails/](trails), [results/trails/](results/trails)):
+`/locate` for every member way, and 3,000 random bicycle routes near each trail with ends up to 8 km apart ([trails/](trails), [results/trails/](results/trails)):
 
 | | Bonneville Shoreline Trail, Utah | Concord–Lake Sunapee Rail Trail, New Hampshire |
 | --- | --- | --- |
 | Relation | [10657432](https://www.openstreetmap.org/relation/10657432), `bicycle;foot`, `rcn;rwn` | [7300836](https://www.openstreetmap.org/relation/7300836), `foot;bicycle`, `rcn;rwn` |
-| Ways found for bicycles | 546 | 21 |
+| Member ways / of these found by `/locate` for bicycles | 561 / 546 | 21 / 21 |
 | Of these in a regional bike network, upstream | 6 | 0 |
 | With the patch | 546 | 21 |
+| Routes found by both, of 3,000 requests | 3,000 | 2,984 |
 | Routes with a lower cost | 1,831 | 461 |
 | Routes with a higher cost | 0 | 0 |
 | Routes that take another path | 40 | 1 |
@@ -31,7 +32,7 @@ The 6 ways are also in other relations with single values. Bicycle costing prefe
 
 ## All changes in an extract
 
-[`compare_tiles.cc`](scripts/compare_tiles.cc) reads the bike network of every directed edge in both tile sets, then compares all other bytes. [`explain_changes.py`](scripts/explain_changes.py) works out from the OSM tags alone, without Valhalla's code, which network each changed way should have.
+[`compare_tiles.cc`](scripts/compare_tiles.cc) reads the bike network of every directed edge in both tile sets, then compares all other bytes except the checksum and the creation date. [`explain_changes.py`](scripts/explain_changes.py) works out from the OSM tags alone, without Valhalla's code, which network each changed way should have.
 
 | | Germany | Utah | New Hampshire |
 | --- | --- | --- | --- |
@@ -65,11 +66,13 @@ The numbers above come from ordinary builds with one thread, so a few tiles diff
 | Tiles compared | 1,151 | 496 | 79 |
 | Ordinary builds, upstream and patch | 34 | 0 | 0 |
 | Ordinary builds, separate relations with upstream and the original with the patch | 35 | 0 | 0 |
-| Without randomness, upstream twice | builds still running | 0 | not run |
-| Without randomness, upstream and patch | builds still running | 0 | not run |
-| Without randomness, separate relations with upstream and the original with the patch | builds still running | 0 | not run |
+| Without randomness, upstream twice | 0 | 0 | not run |
+| Without randomness, upstream and patch | 0 | 0 | not run |
+| Without randomness, separate relations with upstream and the original with the patch | 0 | 0 | not run |
 
-The order of tags matters here because the patch adds strings to `graph.lua`. With only the random numbers constant, the same six tiles of Germany still differed in [both](results/germany/germany-seed-tiles.txt) [comparisons](results/germany/germany-seed-equivalence.txt), in the turn lanes of ways and the type of nodes. [conflicts/](conflicts) finds conflicting tags in all six of them, and in only 35 level 2 tiles of the whole extract.
+So the patch changes nothing but the bike network, and its tiles are those of upstream with separate relations ([Germany](results/germany/germany-fixed-equivalence.txt), [Utah](results/utah/utah-fixed-equivalence.txt)).
+
+The order of tags matters in this comparison because the patch adds strings to `graph.lua`. With only the random numbers constant, the same six tiles of Germany still differed in [both](results/germany/germany-seed-tiles.txt) [comparisons](results/germany/germany-seed-equivalence.txt), in the turn lanes of ways and the type of nodes. [conflicts/](conflicts) finds conflicting tags in all six of them, and in only 35 level 2 tiles of the whole extract.
 
 **A route with a higher cost.** One of the 3,000 New Hampshire routes is reported with a higher cost with the patch (455.8 instead of 453.3). It is the same path, and walking it with `/trace_route` costs less with the patch (455.8 instead of 458.3). Upstream's `/route` reported 5 less than its own path costs, which is the default maneuver penalty. See [dearer/](dearer) and [results/dearer.txt](results/dearer.txt).
 
@@ -77,16 +80,18 @@ The order of tags matters here because the patch adds strings to `graph.lua`. Wi
 
 Upstream and the patch ran in turn on the same machine, and the order changed every round. The Germany builds ran in seven jobs on different machines. [results/summarize.py](results/summarize.py) computes [these numbers](results/summary.txt) and more from the raw values.
 
-| Germany | Pairs | Upstream, median (range) | Patch, median (range) | Mean difference |
+| Germany | Pairs | Upstream, median (range) | Patch, median (range) | Difference within a pair, median (range) |
 | --- | --- | --- | --- | --- |
-| Relation stage, the only one that runs changed code | 50 | 20.3 s (19.5–21.3) | 20.3 s (19.6–20.9) | 0.0 % |
-| Relation stage, peak heap | 10 | 425 MB (403–432) | 425 MB (411–433) | 0.0 % |
-| Full build | 19 | 1,104 s (834–1,258) | 1,149 s (808–1,272) | +2.5 %, p = 0.18 |
-| Full build, without the first pair of each job | 12 | 1,093 s (834–1,197) | 1,132 s (808–1,170) | +0.5 %, p = 0.70 |
-| Full build, CPU time | 12 | 1,946 s (1,558–2,163) | 2,007 s (1,568–2,148) | +1.5 %, p = 0.21 |
-| Full build, peak heap | 7 | 5.96 GB (5.28–6.95) | 6.49 GB (5.56–6.99) | +6.0 %, p = 0.41 |
+| Relation stage, the only one that runs changed code | 50 | 20.3 s (19.5–21.3) | 20.3 s (19.6–20.9) | +0.1 % (−4.9 to +3.5) |
+| Relation stage, peak memory | 10 | 415 MiB (394–422) | 415 MiB (401–423) | +0.3 % (−4.4 to +6.0) |
+| Full build | 19 | 1,104 s (834–1,258) | 1,149 s (808–1,272) | +1.0 % (−9.4 to +21.2) |
+| Full build, without the first pair of each job | 12 | 1,093 s (834–1,197) | 1,132 s (808–1,170) | +0.9 % (−7.4 to +9.5) |
+| Full build, CPU time | 12 | 1,946 s (1,558–2,163) | 2,007 s (1,568–2,148) | +1.3 % (−4.3 to +10.5) |
+| Full build, peak memory | 7 | 5.68 GiB (5.04–6.63) | 6.19 GiB (5.30–6.67) | −3.3 % (−12.2 to +32.3) |
 
-There is no measurable difference. Single pairs of full builds differ by −9 % to +21 %, so these runs can't rule out an effect of a few percent. The relation stage can, and it shows none. The first build of a job reads the extract from a cold disk, and the patch had that place in four of the seven jobs. The heap peaks in the validation, long after the changed code.
+I see no difference beyond the noise. The full builds are too noisy to rule out an effect of a few percent. The relation stage isn't, and it shows none. The first build of a job reads the extract from a cold disk, and the patch had that place in four of the seven jobs.
+
+Memory is `RssAnon`, the anonymous memory of the process, sampled every 50 ms. 11 of the 14 full builds had their peak in the validation at the end and one while adding restrictions, both long after the changed code. For the other two the stage wasn't recorded.
 
 Bicycle routes, one request at a time, 500 requests in each of 8 rounds:
 
@@ -115,7 +120,7 @@ The full suite uses the settings of the project's Linux CI, with sanitizers. The
 
 ## Reproduce
 
-The workflows in [.github/workflows](.github/workflows) run everything after a push to this branch. By hand, on Ubuntu 24.04 with Valhalla's dependencies (`scripts/install-linux-deps.sh`), `time`, `jq`, `osmium-tool` and `pip install osmium==4.4.0`:
+The workflows in [.github/workflows](.github/workflows) produced these results. Each one starts when its own scripts change, and some take the programs from an earlier run by its number. By hand, on Ubuntu 24.04 with Valhalla's dependencies (`scripts/install-linux-deps.sh`), `time`, `jq`, `osmium-tool` and `pip install osmium==4.4.0`:
 
 ```sh
 export W=$HOME/work OUT=$PWD/results
@@ -126,7 +131,10 @@ bash scripts/states.sh utah                                # comparisons, routes
 bash trails/trail.sh utah 10657432                         # one trail
 bash scripts/fetch.sh europe/germany/germany-261221.osm.pbf
 bash scripts/germany.sh compare                            # also: split, time base, time patched
+bash seed/seed.sh compare germany                          # without randomness, also: repeat, split
 ```
+
+`states.sh` and `germany.sh` report a failure if any byte outside the bike network differs. With ordinary builds that happens by chance, see above. `seed.sh` is the strict check.
 
 Geofabrik keeps dated files only for a while. Any newer extract works too, with slightly different numbers.
 
