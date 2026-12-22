@@ -1,0 +1,5 @@
+relation 13124677 {"name": "Camp Trail", "type": "route", "route": "hiking;mtb", "network": "lwn;lcn"}, 10 different member ways
+upstream: 10 ways found for bicycles, 0 in a bike network, 0 in a mountain one
+patched: 10 ways found for bicycles, 10 in a bike network, 10 in a mountain one
+way 220551350, upstream: edge.bike_network false, edge_info.bike_network {"national": false, "regional": false, "local": false, "mountain": false}
+way 220551350, patched: edge.bike_network true, edge_info.bike_network {"national": false, "regional": false, "local": false, "mountain": true}

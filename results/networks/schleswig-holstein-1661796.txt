@@ -1,0 +1,5 @@
+relation 1661796 {"name": "Ochsenweg, Exkurs Ochsenschleichweg", "type": "route", "route": "bicycle", "network": "lcn;lwn"}, 82 different member ways
+upstream: 82 ways found for bicycles, 29 in a bike network, 29 in a local one
+patched: 82 ways found for bicycles, 82 in a bike network, 82 in a local one
+way 24856920, upstream: edge.bike_network false, edge_info.bike_network {"national": false, "regional": false, "local": false, "mountain": false}
+way 24856920, patched: edge.bike_network true, edge_info.bike_network {"national": false, "regional": false, "local": true, "mountain": false}

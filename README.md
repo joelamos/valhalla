@@ -11,7 +11,7 @@ Test results for a change that makes Valhalla read `route=bicycle;foot` + `netwo
 
 Both sides are built from one build tree with the same flags. Only the files of the patch differ.
 
-## Two real trails
+## Routes near two trails
 
 `/locate` for every member way, and 3,000 random bicycle routes near each trail with ends up to 8 km apart ([trails/](trails), [results/trails/](results/trails)):
 
@@ -29,6 +29,22 @@ Both sides are built from one build tree with the same flags. Only the files of 
 The 6 ways are also in other relations with single values. Bicycle costing prefers bike networks only slightly (`kBicycleNetworkFactor` is 0.95), so most routes near a trail stay as they are. This is one of the 40 that change, the one where the choice is easiest to see:
 
 ![Two bicycle routes north of Salt Lake City. Upstream's follows streets, the patched one follows the trail.](results/trails/bonneville-route.png)
+
+## Three more trails checked with `/locate`
+
+These checks ran in an Ubuntu 24.04 ARM container on a Mac with the same Linux binaries as above. [networks.sh](trails/networks.sh) takes a section around each trail from the 2026-12-21 Geofabrik extracts of Utah, New Hampshire and Schleswig-Holstein. Each section contains every member way of the relation.
+
+| Trail | Network | Ways found for bicycles | Before | After |
+| --- | --- | ---: | ---: | ---: |
+| [Whiptail](https://www.openstreetmap.org/relation/9721663), Utah | Local cycling | 26 of 27 | 0 | 26 |
+| [Camp Trail](https://www.openstreetmap.org/relation/13124677), New Hampshire | Mountain biking | 10 of 10 | 0 | 10 |
+| [Ochsenweg, Exkurs Ochsenschleichweg](https://www.openstreetmap.org/relation/1661796), Germany | Local cycling | 82 of 82 | 29 | 82 |
+
+For all five trails, [locate.py](trails/locate.py) queries a point near the middle of each distinct member way with bicycle costing. It counts a way in the listed network when all returned edges with that way ID carry the corresponding `edge_info.bike_network` flag.
+
+The [per-way results](results/networks) use 1 for membership, 0 for no membership and a blank when neither service returned the way. Neither service returned the [footway crossing](https://www.openstreetmap.org/way/1528623427) on Whiptail. The full Utah tile comparison records all 27 ways gaining the local network, including that crossing.
+
+Repeating the three checks with fixed tile and tag order gave identical per-way results. Apart from bike networks, all 37 tiles matched under the comparison below. The `*-fixed-tiles.txt` filenames in [results/networks](results/networks) use the OSM relation ID.
 
 ## All changes in an extract
 
@@ -120,7 +136,7 @@ The full suite uses the settings of the project's Linux CI, with sanitizers. The
 
 ## Reproduce
 
-The workflows in [.github/workflows](.github/workflows) produced these results. Each one starts when its own scripts change, and some take the programs from an earlier run by its number. By hand, on Ubuntu 24.04 with Valhalla's dependencies (`scripts/install-linux-deps.sh`), `time`, `jq`, `osmium-tool` and `pip install osmium==4.4.0`:
+The workflows in [.github/workflows](.github/workflows) produced the full-extract results. Each one starts when its own scripts change, and some take the programs from an earlier run by its number. By hand, on Ubuntu 24.04 with Valhalla's dependencies (`scripts/install-linux-deps.sh`), `time`, `jq`, `osmium-tool` and `pip install osmium==4.4.0`:
 
 ```sh
 export W=$HOME/work OUT=$PWD/results
@@ -135,6 +151,18 @@ bash seed/seed.sh compare germany                          # without randomness,
 ```
 
 `states.sh` and `germany.sh` report a failure if any byte outside the bike network differs. With ordinary builds that happens by chance, see above. `seed.sh` is the strict check.
+
+For the three additional `/locate` checks, use the same binaries and Utah file as above. Run the following from the evidence checkout.
+
+```sh
+bash scripts/fetch.sh north-america/us/new-hampshire/new-hampshire-261221.osm.pbf
+bash scripts/fetch.sh europe/germany/schleswig-holstein/schleswig-holstein-261221.osm.pbf
+for region in utah new-hampshire schleswig-holstein; do
+  THREADS=3 OUT="$PWD/results/networks" bash trails/networks.sh "$region"
+done
+```
+
+To repeat the tile comparison with fixed ordering, run `bash seed/seed.sh compare 9721663` with a symlink from `$W/data/9721663-261221.osm.pbf` to `$W/9721663.osm.pbf`. Substitute the other relation IDs for the other two sections.
 
 Geofabrik keeps dated files only for a while. Any newer extract works too, with slightly different numbers.
 

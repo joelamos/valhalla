@@ -1,0 +1,5 @@
+relation 9721663 {"name": "Whiptail", "type": "route", "route": "bicycle;foot", "network": "lcn"}, 27 different member ways
+upstream: 26 ways found for bicycles, 0 in a bike network, 0 in a local one
+patched: 26 ways found for bicycles, 26 in a bike network, 26 in a local one
+way 58936422, upstream: edge.bike_network false, edge_info.bike_network {"national": false, "regional": false, "local": false, "mountain": false}
+way 58936422, patched: edge.bike_network true, edge_info.bike_network {"national": false, "regional": false, "local": true, "mountain": false}

@@ -1,0 +1,9 @@
+tiles: 9 (10815080 bytes), 0 of them without edges
+tiles with any difference outside the bike network fields: 0
+tiles with a changed bike network: 1
+directed edges: 128878
+in a bike network: 1354 -> 1460
+edges with a changed bike network: 106
+edges that lost a network: 0
+edges where flag and mask disagree: 10 -> 10
+  mask 0 -> 4: 106
