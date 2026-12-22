@@ -1,0 +1,26 @@
+[==========] Running 9 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 9 tests from Lua
+[ RUN      ] Lua.ZeroMantissa
+[       OK ] Lua.ZeroMantissa (0 ms)
+[ RUN      ] Lua.DefaultMeters
+[       OK ] Lua.DefaultMeters (2 ms)
+[ RUN      ] Lua.ExplicitMeters
+[       OK ] Lua.ExplicitMeters (3 ms)
+[ RUN      ] Lua.UnitsCaseInsensitive
+[       OK ] Lua.UnitsCaseInsensitive (0 ms)
+[ RUN      ] Lua.Centimeters
+[       OK ] Lua.Centimeters (0 ms)
+[ RUN      ] Lua.EuropeanDecimal
+[       OK ] Lua.EuropeanDecimal (0 ms)
+[ RUN      ] Lua.FeetAndInches
+[       OK ] Lua.FeetAndInches (6 ms)
+[ RUN      ] Lua.NumberDoublePeriod
+[       OK ] Lua.NumberDoublePeriod (0 ms)
+[ RUN      ] Lua.TestForwardBackward
+[       OK ] Lua.TestForwardBackward (0 ms)
+[----------] 9 tests from Lua (17 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 1 test suite ran. (17 ms total)
+[  PASSED  ] 9 tests.

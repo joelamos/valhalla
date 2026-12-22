@@ -1,0 +1,28 @@
+new-hampshire
+ relations: 20 pairs
+  wall_s  base 0.172 (0.139 to 0.186)  patched 0.172 (0.138 to 0.194)  paired % -0.325 (-25.135 to 29.958)
+  cpu_s  base 0.630 (0.620 to 0.650)  patched 0.630 (0.620 to 0.650)  paired % -0.769 (-4.615 to 3.175)
+  peak_anon_kib  base 23552.000 (16104.000 to 27600.000)  patched 23452.000 (16904.000 to 26760.000)  paired % 1.642 (-25.925 to 45.306)
+ full: 6 pairs
+  wall_s  base 9.793 (9.138 to 11.846)  patched 10.493 (9.748 to 10.909)  paired % 6.635 (-7.916 to 16.383)
+  cpu_s  base 26.565 (24.110 to 32.470)  patched 28.245 (25.860 to 30.280)  paired % 5.239 (-6.745 to 19.411)
+  peak_anon_kib  base 656426.000 (617764.000 to 681784.000)  patched 688338.000 (646524.000 to 718208.000)  paired % 7.347 (-2.332 to 11.925)
+  tile_bytes base: 136622224 to 136622224
+  tile_bytes patched: 136622224 to 136622224
+  max tmpfs use (bytes): 1208369152
+ route-times: 8 pairs
+  ms_per_route  base 0.806 (0.790 to 0.868)  patched 0.821 (0.795 to 0.893)  paired % 1.174 (-0.614 to 3.319)
+utah
+ relations: 20 pairs
+  wall_s  base 0.395 (0.362 to 0.402)  patched 0.396 (0.380 to 0.419)  paired % 0.553 (-3.819 to 5.770)
+  cpu_s  base 1.510 (1.490 to 1.560)  patched 1.505 (1.490 to 1.680)  paired % 0.000 (-3.846 to 9.804)
+  peak_anon_kib  base 31298.000 (29124.000 to 35128.000)  patched 32202.000 (29256.000 to 35292.000)  paired % 2.227 (-13.783 to 15.738)
+ full: 6 pairs
+  wall_s  base 21.636 (21.277 to 22.067)  patched 21.763 (21.217 to 22.393)  paired % 0.436 (-2.364 to 3.388)
+  cpu_s  base 54.530 (54.250 to 55.790)  patched 54.620 (53.030 to 55.940)  paired % 0.562 (-3.531 to 2.192)
+  peak_anon_kib  base 1471820.000 (1361364.000 to 1527252.000)  patched 1453296.000 (1395596.000 to 1563764.000)  paired % 0.852 (-5.584 to 7.549)
+  tile_bytes base: 306141960 to 306141960
+  tile_bytes patched: 306141960 to 306141960
+  max tmpfs use (bytes): 2006290432
+ route-times: 8 pairs
+  ms_per_route  base 4.861 (4.781 to 5.476)  patched 5.042 (4.657 to 5.349)  paired % -1.630 (-5.542 to 8.089)

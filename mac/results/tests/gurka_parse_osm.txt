@@ -1,0 +1,29 @@
+Running main() from /work/src/third_party/googletest/googletest/src/gtest_main.cc
+[==========] Running 4 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 3 tests from ParseWays
+[ RUN      ] ParseWays.OsmWayMarshalling
+[          ] generating map PBF at test/data/gurka_parse_ways/map.pbf
+[          ] building tiles in test/data/gurka_parse_ways
+[       OK ] ParseWays.OsmWayMarshalling (3 ms)
+[ RUN      ] ParseWays.SurfaceLateriteAndClay
+[          ] generating map PBF at test/data/gurka_parse_ways_surface/map.pbf
+[          ] building tiles in test/data/gurka_parse_ways_surface
+[       OK ] ParseWays.SurfaceLateriteAndClay (2 ms)
+[ RUN      ] ParseWays.SurfaceSyntheticAndNatural
+[          ] generating map PBF at test/data/gurka_parse_ways_surface_2/map.pbf
+[          ] building tiles in test/data/gurka_parse_ways_surface_2
+[       OK ] ParseWays.SurfaceSyntheticAndNatural (2 ms)
+[----------] 3 tests from ParseWays (8 ms total)
+
+[----------] 1 test from ParseNodes
+[ RUN      ] ParseNodes.TwoPhaseWayNodesFill
+[          ] generating map PBF at test/data/gurka_parse_way_nodes/map.pbf
+[          ] building tiles in test/data/gurka_parse_way_nodes
+[          ] building tiles in test/data/gurka_parse_way_nodes
+[       OK ] ParseNodes.TwoPhaseWayNodesFill (3 ms)
+[----------] 1 test from ParseNodes (3 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 2 test suites ran. (12 ms total)
+[  PASSED  ] 4 tests.

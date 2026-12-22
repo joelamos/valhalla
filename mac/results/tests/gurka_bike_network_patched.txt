@@ -1,0 +1,81 @@
+Running main() from /work/src/third_party/googletest/googletest/src/gtest_main.cc
+[==========] Running 18 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 18 tests from RouteRelations/BikeNetwork
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/BicycleAndFoot
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/BicycleAndFoot (114 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/ReversedRouteOrder
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/ReversedRouteOrder (102 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/NetworkListOnly
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/NetworkListOnly (100 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/RouteListOnly
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/RouteListOnly (100 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/LocalAndRegional
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/LocalAndRegional (100 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/BicycleAndMtbRoutes
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/BicycleAndMtbRoutes (106 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/RegionalAndMtbNetworks
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/RegionalAndMtbNetworks (103 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/MtbAndHiking
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/MtbAndHiking (104 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/BicycleOnWalkingNetwork
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/BicycleOnWalkingNetwork (102 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/MtbOnWalkingNetwork
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/MtbOnWalkingNetwork (100 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/MtbWithoutNetwork
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/MtbWithoutNetwork (100 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/WhitespaceAndDuplicates
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/WhitespaceAndDuplicates (106 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/WholeRouteValue
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/WholeRouteValue (105 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/WholeNetworkValue
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/WholeNetworkValue (107 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/SingleRegionalRoute
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/SingleRegionalRoute (108 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/SingleMtbNetwork
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/SingleMtbNetwork (106 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/SingleMtbRoute
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/SingleMtbRoute (103 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/SingleFootRoute
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/SingleFootRoute (103 ms)
+[----------] 18 tests from RouteRelations/BikeNetwork (1880 ms total)
+
+[----------] Global test environment tear-down
+[==========] 18 tests from 1 test suite ran. (1881 ms total)
+[  PASSED  ] 18 tests.

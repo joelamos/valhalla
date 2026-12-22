@@ -1,0 +1,9 @@
+Match utah/changes.csv utah/utah-changed.csv
+Match utah/fixed-changes.csv utah/utah-changed.csv
+Match utah/utah-moved.json utah/utah-moved.json
+Match utah/utah-10657432-moved.json trails/utah-10657432-moved.json
+Match utah/9721663.csv networks/utah-9721663.csv
+Match new-hampshire/changes.csv new-hampshire/new-hampshire-changed.csv
+Match new-hampshire/new-hampshire-moved.json new-hampshire/new-hampshire-moved.json
+Match new-hampshire/new-hampshire-7300836-moved.json trails/new-hampshire-7300836-moved.json
+Match new-hampshire/13124677.csv networks/new-hampshire-13124677.csv

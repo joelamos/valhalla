@@ -1,0 +1,17 @@
+round,side,ms_per_route
+1,base,5.4760
+1,patched,5.1725
+2,patched,4.6568
+2,base,4.8974
+3,base,4.8247
+3,patched,4.7193
+4,patched,5.1042
+4,base,4.7813
+5,base,4.9739
+5,patched,5.3488
+6,patched,5.1938
+6,base,4.8051
+7,base,5.2111
+7,patched,4.9801
+8,patched,4.7538
+8,base,4.8055

@@ -1,0 +1,17 @@
+2026-12-22 23:27:11.638300636 [INFO] Running valhalla_build_tiles with 4 thread(s).
+2026-12-22 23:27:11.638440761 [INFO] Start stage = initialize End stage = parseways
+2026-12-22 23:27:11.639439678 [INFO] Parsing files for ways: /work/data/utah-261221.osm.pbf
+2026-12-22 23:27:11.639734845 [INFO] Parsing ways...
+2026-12-22 23:27:18.007123334 [INFO] Clarifying and fixing cul-de-sacs...
+2026-12-22 23:27:18.207758334 [INFO] Added 495 culdesac roundabouts from 763 candidates.
+2026-12-22 23:27:18.207867750 [TIMING] src/mjolnir/pbfgraphparser.cc::clarify_and_fix took 0s
+2026-12-22 23:27:18.207908250 [INFO] Finished with 721845 routable ways containing 8825368 nodes
+2026-12-22 23:27:18.215791167 [INFO] Sorting osm access tags by way id...
+2026-12-22 23:27:18.223344459 [INFO] Finished
+2026-12-22 23:27:18.224299625 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseWays took 6s
+2026-12-22 23:27:18.224359500 [INFO] Write OSMData to temp files
+2026-12-22 23:27:18.228798542 [INFO] Done
+2026-12-22 23:27:18.228833834 [TIMING] src/mjolnir/osmdata.cc::write_to_temp_files took 0s
+2026-12-22 23:27:18.228873625 [WARN] [parseways] 87 OSM time range conditions that could not be parsed
+2026-12-22 23:27:18.228901459 [WARN] [parseways] 4 OSM time range conditions with unsupported features (years, sun events, ...)
+2026-12-22 23:27:18.231288917 [TIMING] src/mjolnir/util.cc::build_tile_set took 6s

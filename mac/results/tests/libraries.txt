@@ -1,0 +1,8 @@
+base valhalla_build_tiles /work/base/lib/libvalhalla.so.3
+base valhalla_service /work/base/lib/libvalhalla.so.3
+ad7fc8021b1d43f0362df190fc7a1bd727983775ed2ad62e4c78e95a3fe1c304  base/lib/libvalhalla.so.3
+de2e5104c3947ab0e23da61613c0b2fcaa08388d4355743373b9154bc937eba4  base/graph.lua
+patched valhalla_build_tiles /work/patched/lib/libvalhalla.so.3
+patched valhalla_service /work/patched/lib/libvalhalla.so.3
+1ae4efbb1c7a590504db77d13bc013bd34c1aec883953a74f19b9b8e0d2f29c7  patched/lib/libvalhalla.so.3
+a7915a78ebae021c0fc7c4129a1213976f6d9bbf4e55cd8364c360079009256b  patched/graph.lua

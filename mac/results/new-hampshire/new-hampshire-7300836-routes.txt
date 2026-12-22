@@ -1,0 +1,4 @@
+3000 requests, 2984 routed by both, 0 routed by only one
+cost: 461 lower, 2523 same, 0 higher
+different path: 1
+cost reduction where lower: median 0.10 %, max 1.07 %

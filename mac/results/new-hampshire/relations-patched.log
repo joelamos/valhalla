@@ -1,0 +1,17 @@
+2026-12-22 23:31:58.126494547 [INFO] Running valhalla_build_tiles with 4 thread(s).
+2026-12-22 23:31:58.126543005 [INFO] Start stage = parserelations End stage = parserelations
+2026-12-22 23:31:58.127532755 [INFO] Read OSMData from temp files
+2026-12-22 23:31:58.130297588 [INFO] Done
+2026-12-22 23:31:58.130310880 [TIMING] src/mjolnir/osmdata.cc::read_from_temp_files took 0s
+2026-12-22 23:31:58.130332922 [INFO] Parsing files for relations: /work/data/new-hampshire-261221.osm.pbf
+2026-12-22 23:31:58.130447172 [INFO] Parsing relations...
+2026-12-22 23:31:58.281470505 [INFO] Finished with 1899 simple turn restrictions
+2026-12-22 23:31:58.281478713 [INFO] Finished with 0 lane connections
+2026-12-22 23:31:58.281549088 [INFO] Sorting complex restrictions by from id...
+2026-12-22 23:31:58.281614588 [INFO] Sorting complex restrictions by to id...
+2026-12-22 23:31:58.281671005 [INFO] Finished
+2026-12-22 23:31:58.281859838 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseRelations took 0s
+2026-12-22 23:31:58.281866755 [INFO] Write OSMData to temp files
+2026-12-22 23:31:58.282613547 [INFO] Done
+2026-12-22 23:31:58.282615963 [TIMING] src/mjolnir/osmdata.cc::write_to_temp_files took 0s
+2026-12-22 23:31:58.283702505 [TIMING] src/mjolnir/util.cc::build_tile_set took 0s

@@ -1,0 +1,336 @@
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from GraphParser
+[ RUN      ] GraphParser.TestBollardsGatesAndAccess
+2026-12-22 23:17:53.137307794 [INFO] Parsing files for ways: /work/src/test/data/liechtenstein-latest.osm.pbf
+2026-12-22 23:17:53.137485044 [INFO] Parsing ways...
+2026-12-22 23:17:53.181342878 [INFO] Clarifying and fixing cul-de-sacs...
+2026-12-22 23:17:53.183139919 [INFO] Added 3 culdesac roundabouts from 5 candidates.
+2026-12-22 23:17:53.183210503 [TIMING] src/mjolnir/pbfgraphparser.cc::clarify_and_fix took 0s
+2026-12-22 23:17:53.183254628 [INFO] Finished with 4623 routable ways containing 60290 nodes
+2026-12-22 23:17:53.183372294 [INFO] Sorting osm access tags by way id...
+2026-12-22 23:17:53.183484919 [INFO] Finished
+2026-12-22 23:17:53.183582753 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseWays took 0s
+2026-12-22 23:17:53.184295128 [INFO] Parsing files for relations: /work/src/test/data/liechtenstein-latest.osm.pbf
+2026-12-22 23:17:53.184396878 [INFO] Parsing relations...
+2026-12-22 23:17:53.188529878 [INFO] Finished with 3 simple turn restrictions
+2026-12-22 23:17:53.188583253 [INFO] Finished with 0 lane connections
+2026-12-22 23:17:53.188644044 [INFO] Sorting complex restrictions by from id...
+2026-12-22 23:17:53.188700711 [INFO] Sorting complex restrictions by to id...
+2026-12-22 23:17:53.188755753 [INFO] Finished
+2026-12-22 23:17:53.188912128 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseRelations took 0s
+2026-12-22 23:17:53.189585711 [INFO] Parsing files for nodes: /work/src/test/data/liechtenstein-latest.osm.pbf
+2026-12-22 23:17:53.189623503 [INFO] Sorting osm way node references by node id...
+2026-12-22 23:17:53.191894003 [INFO] Parsing nodes...
+2026-12-22 23:17:53.198256461 [INFO] Finished with 54066 nodes contained in routable ways
+2026-12-22 23:17:53.198306753 [INFO] Sorting osm way node references by way index and node shape index...
+2026-12-22 23:17:53.201153753 [INFO] Finished: changeset id 32913998
+2026-12-22 23:17:53.201192961 [INFO] Number of nodes with refs (exits) = 0
+2026-12-22 23:17:53.201227003 [INFO] Number of nodes with exit_to = 0
+2026-12-22 23:17:53.201259669 [INFO] Number of nodes with names = 0
+2026-12-22 23:17:53.201292003 [INFO] Number of nodes with linguistics = 1
+2026-12-22 23:17:53.201324169 [INFO] Number of way refs = 0
+2026-12-22 23:17:53.201356211 [INFO] Number of reverse way refs = 0
+2026-12-22 23:17:53.201388336 [INFO] Unique Node Strings (names, refs, etc.) = 0
+2026-12-22 23:17:53.201420003 [INFO] Unique Strings (names, refs, etc.) = 894
+2026-12-22 23:17:53.201518169 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseNodes took 0s
+[       OK ] GraphParser.TestBollardsGatesAndAccess (67 ms)
+[ RUN      ] GraphParser.TestRemovableBollards
+2026-12-22 23:17:53.204929961 [INFO] Parsing files for ways: /work/src/test/data/rome.osm.pbf
+2026-12-22 23:17:53.205186044 [INFO] Parsing ways...
+2026-12-22 23:17:53.210363461 [INFO] Clarifying and fixing cul-de-sacs...
+2026-12-22 23:17:53.210424253 [INFO] Added 0 culdesac roundabouts from 0 candidates.
+2026-12-22 23:17:53.210460628 [TIMING] src/mjolnir/pbfgraphparser.cc::clarify_and_fix took 0s
+2026-12-22 23:17:53.210492544 [INFO] Finished with 56 routable ways containing 251 nodes
+2026-12-22 23:17:53.210545544 [INFO] Sorting osm access tags by way id...
+2026-12-22 23:17:53.210609003 [INFO] Finished
+2026-12-22 23:17:53.210690628 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseWays took 0s
+2026-12-22 23:17:53.211346544 [INFO] Parsing files for relations: /work/src/test/data/rome.osm.pbf
+2026-12-22 23:17:53.211422336 [INFO] Parsing relations...
+2026-12-22 23:17:53.212461836 [INFO] Finished with 13 simple turn restrictions
+2026-12-22 23:17:53.212551794 [INFO] Finished with 0 lane connections
+2026-12-22 23:17:53.212602878 [INFO] Sorting complex restrictions by from id...
+2026-12-22 23:17:53.212675419 [INFO] Sorting complex restrictions by to id...
+2026-12-22 23:17:53.212733836 [INFO] Finished
+2026-12-22 23:17:53.212842794 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseRelations took 0s
+2026-12-22 23:17:53.213546294 [INFO] Parsing files for nodes: /work/src/test/data/rome.osm.pbf
+2026-12-22 23:17:53.213585878 [INFO] Sorting osm way node references by node id...
+2026-12-22 23:17:53.213691253 [INFO] Parsing nodes...
+2026-12-22 23:17:53.214100086 [INFO] Finished with 185 nodes contained in routable ways
+2026-12-22 23:17:53.214131628 [INFO] Sorting osm way node references by way index and node shape index...
+2026-12-22 23:17:53.214204836 [INFO] Finished: changeset id 28781513
+2026-12-22 23:17:53.214236128 [INFO] Number of nodes with refs (exits) = 0
+2026-12-22 23:17:53.214267628 [INFO] Number of nodes with exit_to = 0
+2026-12-22 23:17:53.214298711 [INFO] Number of nodes with names = 0
+2026-12-22 23:17:53.214328128 [INFO] Number of nodes with linguistics = 1
+2026-12-22 23:17:53.214358753 [INFO] Number of way refs = 0
+2026-12-22 23:17:53.214388628 [INFO] Number of reverse way refs = 0
+2026-12-22 23:17:53.214417461 [INFO] Unique Node Strings (names, refs, etc.) = 0
+2026-12-22 23:17:53.214446836 [INFO] Unique Strings (names, refs, etc.) = 18
+2026-12-22 23:17:53.214531586 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseNodes took 0s
+[       OK ] GraphParser.TestRemovableBollards (10 ms)
+[ RUN      ] GraphParser.TestBicycleTrafficSignals
+2026-12-22 23:17:53.215334044 [INFO] Parsing files for ways: /work/src/test/data/nyc.osm.pbf
+2026-12-22 23:17:53.215560836 [INFO] Parsing ways...
+2026-12-22 23:17:53.221957169 [INFO] Clarifying and fixing cul-de-sacs...
+2026-12-22 23:17:53.222016336 [INFO] Added 0 culdesac roundabouts from 0 candidates.
+2026-12-22 23:17:53.222049836 [TIMING] src/mjolnir/pbfgraphparser.cc::clarify_and_fix took 0s
+2026-12-22 23:17:53.222082753 [INFO] Finished with 94 routable ways containing 906 nodes
+2026-12-22 23:17:53.222138044 [INFO] Sorting osm access tags by way id...
+2026-12-22 23:17:53.222201461 [INFO] Finished
+2026-12-22 23:17:53.222287794 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseWays took 0s
+2026-12-22 23:17:53.222969669 [INFO] Parsing files for relations: /work/src/test/data/nyc.osm.pbf
+2026-12-22 23:17:53.223049753 [INFO] Parsing relations...
+2026-12-22 23:17:53.223676961 [INFO] Finished with 0 simple turn restrictions
+2026-12-22 23:17:53.223711378 [INFO] Finished with 0 lane connections
+2026-12-22 23:17:53.223756961 [INFO] Sorting complex restrictions by from id...
+2026-12-22 23:17:53.223815169 [INFO] Sorting complex restrictions by to id...
+2026-12-22 23:17:53.223879878 [INFO] Finished
+2026-12-22 23:17:53.223971419 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseRelations took 0s
+2026-12-22 23:17:53.224664211 [INFO] Parsing files for nodes: /work/src/test/data/nyc.osm.pbf
+2026-12-22 23:17:53.224703336 [INFO] Sorting osm way node references by node id...
+2026-12-22 23:17:53.224789586 [INFO] Parsing nodes...
+2026-12-22 23:17:53.226185753 [INFO] Finished with 704 nodes contained in routable ways
+2026-12-22 23:17:53.226217003 [INFO] Sorting osm way node references by way index and node shape index...
+2026-12-22 23:17:53.226313961 [INFO] Finished: changeset id 28660588
+2026-12-22 23:17:53.226343919 [INFO] Number of nodes with refs (exits) = 0
+2026-12-22 23:17:53.226372961 [INFO] Number of nodes with exit_to = 0
+2026-12-22 23:17:53.226405544 [INFO] Number of nodes with names = 0
+2026-12-22 23:17:53.226470086 [INFO] Number of nodes with linguistics = 1
+2026-12-22 23:17:53.226498503 [INFO] Number of way refs = 74
+2026-12-22 23:17:53.226526211 [INFO] Number of reverse way refs = 0
+2026-12-22 23:17:53.226553794 [INFO] Unique Node Strings (names, refs, etc.) = 0
+2026-12-22 23:17:53.226582169 [INFO] Unique Strings (names, refs, etc.) = 46
+2026-12-22 23:17:53.226669003 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseNodes took 0s
+[       OK ] GraphParser.TestBicycleTrafficSignals (12 ms)
+[ RUN      ] GraphParser.TestExits
+2026-12-22 23:17:53.227467628 [INFO] Parsing files for ways: /work/src/test/data/harrisburg.osm.pbf
+2026-12-22 23:17:53.227565128 [INFO] Parsing ways...
+2026-12-22 23:17:53.254628169 [INFO] Clarifying and fixing cul-de-sacs...
+2026-12-22 23:17:53.255381461 [INFO] Added 16 culdesac roundabouts from 26 candidates.
+2026-12-22 23:17:53.255428419 [TIMING] src/mjolnir/pbfgraphparser.cc::clarify_and_fix took 0s
+2026-12-22 23:17:53.255465544 [INFO] Finished with 2513 routable ways containing 21587 nodes
+2026-12-22 23:17:53.255550836 [INFO] Sorting osm access tags by way id...
+2026-12-22 23:17:53.255637128 [INFO] Finished
+2026-12-22 23:17:53.255739253 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseWays took 0s
+2026-12-22 23:17:53.256446169 [INFO] Parsing files for relations: /work/src/test/data/harrisburg.osm.pbf
+2026-12-22 23:17:53.256528711 [INFO] Parsing relations...
+2026-12-22 23:17:53.258757003 [INFO] Finished with 11 simple turn restrictions
+2026-12-22 23:17:53.258797919 [INFO] Finished with 0 lane connections
+2026-12-22 23:17:53.258851878 [INFO] Sorting complex restrictions by from id...
+2026-12-22 23:17:53.258916253 [INFO] Sorting complex restrictions by to id...
+2026-12-22 23:17:53.258992044 [INFO] Finished
+2026-12-22 23:17:53.259088003 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseRelations took 0s
+2026-12-22 23:17:53.259784086 [INFO] Parsing files for nodes: /work/src/test/data/harrisburg.osm.pbf
+2026-12-22 23:17:53.259820878 [INFO] Sorting osm way node references by node id...
+2026-12-22 23:17:53.260673961 [INFO] Parsing nodes...
+2026-12-22 23:17:53.265271211 [INFO] Finished with 17181 nodes contained in routable ways
+2026-12-22 23:17:53.265316628 [INFO] Sorting osm way node references by way index and node shape index...
+2026-12-22 23:17:53.266407961 [INFO] Finished: changeset id 28672605
+2026-12-22 23:17:53.266445461 [INFO] Number of nodes with refs (exits) = 31
+2026-12-22 23:17:53.266479378 [INFO] Number of nodes with exit_to = 1
+2026-12-22 23:17:53.266512086 [INFO] Number of nodes with names = 2
+2026-12-22 23:17:53.266545169 [INFO] Number of nodes with linguistics = 1
+2026-12-22 23:17:53.266577919 [INFO] Number of way refs = 2950
+2026-12-22 23:17:53.266610586 [INFO] Number of reverse way refs = 0
+2026-12-22 23:17:53.266643086 [INFO] Unique Node Strings (names, refs, etc.) = 19
+2026-12-22 23:17:53.266675086 [INFO] Unique Strings (names, refs, etc.) = 1416
+2026-12-22 23:17:53.266774378 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseNodes took 0s
+[       OK ] GraphParser.TestExits (40 ms)
+[ RUN      ] GraphParser.TestBaltimoreArea
+2026-12-22 23:17:53.268495044 [INFO] Parsing files for ways: /work/src/test/data/baltimore.osm.pbf
+2026-12-22 23:17:53.268640169 [INFO] Parsing ways...
+2026-12-22 23:17:53.308530211 [INFO] Clarifying and fixing cul-de-sacs...
+2026-12-22 23:17:53.309313461 [INFO] Added 4 culdesac roundabouts from 5 candidates.
+2026-12-22 23:17:53.309370128 [TIMING] src/mjolnir/pbfgraphparser.cc::clarify_and_fix took 0s
+2026-12-22 23:17:53.309411961 [INFO] Finished with 3827 routable ways containing 23631 nodes
+2026-12-22 23:17:53.309494794 [INFO] Sorting osm access tags by way id...
+2026-12-22 23:17:53.309634669 [INFO] Finished
+2026-12-22 23:17:53.309733336 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseWays took 0s
+2026-12-22 23:17:53.310437211 [INFO] Parsing files for relations: /work/src/test/data/baltimore.osm.pbf
+2026-12-22 23:17:53.310516211 [INFO] Parsing relations...
+2026-12-22 23:17:53.313594419 [INFO] Finished with 3 simple turn restrictions
+2026-12-22 23:17:53.313633336 [INFO] Finished with 0 lane connections
+2026-12-22 23:17:53.313689461 [INFO] Sorting complex restrictions by from id...
+2026-12-22 23:17:53.313750211 [INFO] Sorting complex restrictions by to id...
+2026-12-22 23:17:53.313808419 [INFO] Finished
+2026-12-22 23:17:53.313923461 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseRelations took 0s
+2026-12-22 23:17:53.314641128 [INFO] Parsing files for nodes: /work/src/test/data/baltimore.osm.pbf
+2026-12-22 23:17:53.314681044 [INFO] Sorting osm way node references by node id...
+2026-12-22 23:17:53.315566586 [INFO] Parsing nodes...
+2026-12-22 23:17:53.322691753 [INFO] Finished with 16638 nodes contained in routable ways
+2026-12-22 23:17:53.322731586 [INFO] Sorting osm way node references by way index and node shape index...
+2026-12-22 23:17:53.323861503 [INFO] Finished: changeset id 29141714
+2026-12-22 23:17:53.323893378 [INFO] Number of nodes with refs (exits) = 18
+2026-12-22 23:17:53.323922878 [INFO] Number of nodes with exit_to = 18
+2026-12-22 23:17:53.323951753 [INFO] Number of nodes with names = 0
+2026-12-22 23:17:53.323983919 [INFO] Number of nodes with linguistics = 1
+2026-12-22 23:17:53.324013044 [INFO] Number of way refs = 1221
+2026-12-22 23:17:53.324041669 [INFO] Number of reverse way refs = 0
+2026-12-22 23:17:53.324069419 [INFO] Unique Node Strings (names, refs, etc.) = 26
+2026-12-22 23:17:53.324097253 [INFO] Unique Strings (names, refs, etc.) = 596
+2026-12-22 23:17:53.324207794 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseNodes took 0s
+[       OK ] GraphParser.TestBaltimoreArea (57 ms)
+[ RUN      ] GraphParser.TestBike
+2026-12-22 23:17:53.326122961 [INFO] Parsing files for ways: /work/src/test/data/bike.osm.pbf
+2026-12-22 23:17:53.326273336 [INFO] Parsing ways...
+2026-12-22 23:17:53.327947169 [INFO] Clarifying and fixing cul-de-sacs...
+2026-12-22 23:17:53.328015669 [INFO] Added 0 culdesac roundabouts from 0 candidates.
+2026-12-22 23:17:53.328048878 [TIMING] src/mjolnir/pbfgraphparser.cc::clarify_and_fix took 0s
+2026-12-22 23:17:53.328080003 [INFO] Finished with 21 routable ways containing 90 nodes
+2026-12-22 23:17:53.328129378 [INFO] Sorting osm access tags by way id...
+2026-12-22 23:17:53.328187544 [INFO] Finished
+2026-12-22 23:17:53.328266378 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseWays took 0s
+2026-12-22 23:17:53.328925628 [INFO] Parsing files for relations: /work/src/test/data/bike.osm.pbf
+2026-12-22 23:17:53.328997836 [INFO] Parsing relations...
+2026-12-22 23:17:53.329168586 [INFO] Finished with 0 simple turn restrictions
+2026-12-22 23:17:53.329198711 [INFO] Finished with 0 lane connections
+2026-12-22 23:17:53.329245128 [INFO] Sorting complex restrictions by from id...
+2026-12-22 23:17:53.329299378 [INFO] Sorting complex restrictions by to id...
+2026-12-22 23:17:53.329351878 [INFO] Finished
+2026-12-22 23:17:53.329428919 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseRelations took 0s
+2026-12-22 23:17:53.330064211 [INFO] Parsing files for nodes: /work/src/test/data/bike.osm.pbf
+2026-12-22 23:17:53.330098794 [INFO] Sorting osm way node references by node id...
+2026-12-22 23:17:53.330157294 [INFO] Parsing nodes...
+2026-12-22 23:17:53.330401294 [INFO] Finished with 61 nodes contained in routable ways
+2026-12-22 23:17:53.330475711 [INFO] Sorting osm way node references by way index and node shape index...
+2026-12-22 23:17:53.330538544 [INFO] Finished: changeset id 32074690
+2026-12-22 23:17:53.330567628 [INFO] Number of nodes with refs (exits) = 0
+2026-12-22 23:17:53.330596503 [INFO] Number of nodes with exit_to = 0
+2026-12-22 23:17:53.330624294 [INFO] Number of nodes with names = 0
+2026-12-22 23:17:53.330652586 [INFO] Number of nodes with linguistics = 1
+2026-12-22 23:17:53.330680669 [INFO] Number of way refs = 0
+2026-12-22 23:17:53.330708711 [INFO] Number of reverse way refs = 0
+2026-12-22 23:17:53.330736336 [INFO] Unique Node Strings (names, refs, etc.) = 0
+2026-12-22 23:17:53.330764586 [INFO] Unique Strings (names, refs, etc.) = 6
+2026-12-22 23:17:53.330845919 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseNodes took 0s
+[       OK ] GraphParser.TestBike (5 ms)
+[ RUN      ] GraphParser.TestBus
+2026-12-22 23:17:53.331610461 [INFO] Parsing files for ways: /work/src/test/data/bus.osm.pbf
+2026-12-22 23:17:53.331701586 [INFO] Parsing ways...
+2026-12-22 23:17:53.344791086 [INFO] Clarifying and fixing cul-de-sacs...
+2026-12-22 23:17:53.344899336 [INFO] Added 0 culdesac roundabouts from 0 candidates.
+2026-12-22 23:17:53.344931503 [TIMING] src/mjolnir/pbfgraphparser.cc::clarify_and_fix took 0s
+2026-12-22 23:17:53.344961253 [INFO] Finished with 499 routable ways containing 3208 nodes
+2026-12-22 23:17:53.345012961 [INFO] Sorting osm access tags by way id...
+2026-12-22 23:17:53.345076253 [INFO] Finished
+2026-12-22 23:17:53.345155836 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseWays took 0s
+2026-12-22 23:17:53.345838544 [INFO] Parsing files for relations: /work/src/test/data/bus.osm.pbf
+2026-12-22 23:17:53.345917003 [INFO] Parsing relations...
+2026-12-22 23:17:53.347304044 [INFO] Finished with 22 simple turn restrictions
+2026-12-22 23:17:53.347334961 [INFO] Finished with 0 lane connections
+2026-12-22 23:17:53.347384294 [INFO] Sorting complex restrictions by from id...
+2026-12-22 23:17:53.347447336 [INFO] Sorting complex restrictions by to id...
+2026-12-22 23:17:53.347501878 [INFO] Finished
+2026-12-22 23:17:53.347603669 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseRelations took 0s
+2026-12-22 23:17:53.348294461 [INFO] Parsing files for nodes: /work/src/test/data/bus.osm.pbf
+2026-12-22 23:17:53.348329169 [INFO] Sorting osm way node references by node id...
+2026-12-22 23:17:53.348504711 [INFO] Parsing nodes...
+2026-12-22 23:17:53.350915294 [INFO] Finished with 2543 nodes contained in routable ways
+2026-12-22 23:17:53.350953711 [INFO] Sorting osm way node references by way index and node shape index...
+2026-12-22 23:17:53.351149794 [INFO] Finished: changeset id 32067657
+2026-12-22 23:17:53.351184461 [INFO] Number of nodes with refs (exits) = 0
+2026-12-22 23:17:53.351215961 [INFO] Number of nodes with exit_to = 0
+2026-12-22 23:17:53.351246503 [INFO] Number of nodes with names = 0
+2026-12-22 23:17:53.351277211 [INFO] Number of nodes with linguistics = 1
+2026-12-22 23:17:53.351307128 [INFO] Number of way refs = 0
+2026-12-22 23:17:53.351337669 [INFO] Number of reverse way refs = 0
+2026-12-22 23:17:53.351369836 [INFO] Unique Node Strings (names, refs, etc.) = 0
+2026-12-22 23:17:53.351408253 [INFO] Unique Strings (names, refs, etc.) = 92
+2026-12-22 23:17:53.351498753 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseNodes took 0s
+[       OK ] GraphParser.TestBus (20 ms)
+[ RUN      ] GraphParser.TestImportBssNode
+2026-12-22 23:17:53.352402753 [INFO] Parsing files for ways: /work/src/test/data/rome.osm.pbf
+2026-12-22 23:17:53.352551461 [INFO] Parsing ways...
+2026-12-22 23:17:53.356560253 [INFO] Clarifying and fixing cul-de-sacs...
+2026-12-22 23:17:53.356655628 [INFO] Added 0 culdesac roundabouts from 0 candidates.
+2026-12-22 23:17:53.356686461 [TIMING] src/mjolnir/pbfgraphparser.cc::clarify_and_fix took 0s
+2026-12-22 23:17:53.356715836 [INFO] Finished with 56 routable ways containing 251 nodes
+2026-12-22 23:17:53.356763836 [INFO] Sorting osm access tags by way id...
+2026-12-22 23:17:53.356821586 [INFO] Finished
+2026-12-22 23:17:53.356899336 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseWays took 0s
+2026-12-22 23:17:53.357559378 [INFO] Parsing files for relations: /work/src/test/data/rome.osm.pbf
+2026-12-22 23:17:53.357641461 [INFO] Parsing relations...
+2026-12-22 23:17:53.358646544 [INFO] Finished with 13 simple turn restrictions
+2026-12-22 23:17:53.358680378 [INFO] Finished with 0 lane connections
+2026-12-22 23:17:53.358727461 [INFO] Sorting complex restrictions by from id...
+2026-12-22 23:17:53.358785878 [INFO] Sorting complex restrictions by to id...
+2026-12-22 23:17:53.358842586 [INFO] Finished
+2026-12-22 23:17:53.358951044 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseRelations took 0s
+2026-12-22 23:17:53.359647003 [INFO] Parsing files for nodes: /work/src/test/data/rome.osm.pbf
+2026-12-22 23:17:53.359686961 [INFO] Parsing bss nodes...
+2026-12-22 23:17:53.361739003 [INFO] Found 1 bss nodes...
+2026-12-22 23:17:53.361783128 [INFO] Sorting osm way node references by node id...
+2026-12-22 23:17:53.361861169 [INFO] Parsing nodes...
+2026-12-22 23:17:53.362267294 [INFO] Finished with 185 nodes contained in routable ways
+2026-12-22 23:17:53.362301211 [INFO] Sorting osm way node references by way index and node shape index...
+2026-12-22 23:17:53.362372294 [INFO] Finished: changeset id 28781513
+2026-12-22 23:17:53.362406711 [INFO] Number of nodes with refs (exits) = 0
+2026-12-22 23:17:53.362437211 [INFO] Number of nodes with exit_to = 0
+2026-12-22 23:17:53.362465003 [INFO] Number of nodes with names = 1
+2026-12-22 23:17:53.362494086 [INFO] Number of nodes with linguistics = 1
+2026-12-22 23:17:53.362524044 [INFO] Number of way refs = 0
+2026-12-22 23:17:53.362554044 [INFO] Number of reverse way refs = 0
+2026-12-22 23:17:53.362584211 [INFO] Unique Node Strings (names, refs, etc.) = 1
+2026-12-22 23:17:53.362614169 [INFO] Unique Strings (names, refs, etc.) = 18
+2026-12-22 23:17:53.362708253 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseNodes took 0s
+2026-12-22 23:17:53.363011086 [INFO] Creating graph edges from ways...
+2026-12-22 23:17:53.363536336 [INFO] Finished with 69 graph edges
+2026-12-22 23:17:53.363603669 [INFO] Sorting graph...
+2026-12-22 23:17:53.363733169 [INFO] Nodes processed. Sorting begin and end nodes by edge.
+2026-12-22 23:17:53.363804128 [INFO] Sorting begin and end nodes done. Populating edges...
+2026-12-22 23:17:53.363858836 [INFO] Finished with 59 graph nodes
+2026-12-22 23:17:53.363901169 [TIMING] src/mjolnir/graphbuilder.cc::BuildEdges took 0s
+2026-12-22 23:17:53.363940169 [INFO] Building edge shapes from 251 way nodes...
+2026-12-22 23:17:53.364141544 [TIMING] src/mjolnir/graphbuilder.cc::BuildEdgeShapes took 0s
+2026-12-22 23:17:53.364176794 [INFO] Reclassifying_V2 link graph edges...
+2026-12-22 23:17:53.364329586 [INFO] Class: 0 exit count = 0
+2026-12-22 23:17:53.364361878 [INFO] Class: 1 exit count = 0
+2026-12-22 23:17:53.364391211 [INFO] Class: 2 exit count = 0
+2026-12-22 23:17:53.364421086 [INFO] Class: 3 exit count = 0
+2026-12-22 23:17:53.364452586 [INFO] Class: 4 exit count = 0
+2026-12-22 23:17:53.364485336 [INFO] Class: 5 exit count = 0
+2026-12-22 23:17:53.364517253 [INFO] Class: 6 exit count = 0
+2026-12-22 23:17:53.364548128 [INFO] Class: 7 exit count = 0
+2026-12-22 23:17:53.364624294 [INFO] Finished with 0 link edges reclassified.  Turn channel count = 0
+2026-12-22 23:17:53.364680128 [TIMING] src/mjolnir/linkclassification.cc::ReclassifyLinks took 0s
+2026-12-22 23:17:53.364714378 [INFO] Reclassifying ferry connection graph edges...
+2026-12-22 23:17:53.364862169 [INFO] Finished ReclassifyFerryEdges: ferry_endpoint_count = 0, 0 edges reclassified
+2026-12-22 23:17:53.364914003 [TIMING] src/mjolnir/ferry_connections.cc::ReclassifyFerryConnections took 0s
+2026-12-22 23:17:53.373716378 [TIMING] src/mjolnir/graphbuilder.cc::ComputeFerrySpeeds took 0s
+2026-12-22 23:17:53.373752086 [INFO] Building 1 tiles with 8 threads...
+2026-12-22 23:17:53.375888336 [WARN] Admin db not found. Not saving admin information.
+2026-12-22 23:17:53.375922420 [WARN] Time zone db not found.  Not saving time zone information.
+2026-12-22 23:17:53.375902253 [WARN] Admin db not found. Not saving admin information.
+2026-12-22 23:17:53.375988836 [WARN] Time zone db not found.  Not saving time zone information.
+2026-12-22 23:17:53.376028920 [WARN] Admin db not found. Not saving admin information.
+2026-12-22 23:17:53.376183211 [WARN] Time zone db not found.  Not saving time zone information.
+2026-12-22 23:17:53.376148045 [WARN] Admin db not found. Not saving admin information.
+2026-12-22 23:17:53.376359253 [WARN] Time zone db not found.  Not saving time zone information.
+2026-12-22 23:17:53.376266128 [WARN] Admin db not found. Not saving admin information.
+2026-12-22 23:17:53.376113128 [WARN] Admin db not found. Not saving admin information.
+2026-12-22 23:17:53.376460086 [WARN] Time zone db not found.  Not saving time zone information.
+2026-12-22 23:17:53.376279795 [WARN] Admin db not found. Not saving admin information.
+2026-12-22 23:17:53.376610920 [WARN] Time zone db not found.  Not saving time zone information.
+2026-12-22 23:17:53.376255961 [WARN] Admin db not found. Not saving admin information.
+2026-12-22 23:17:53.376712253 [WARN] Time zone db not found.  Not saving time zone information.
+2026-12-22 23:17:53.376751378 [WARN] Time zone db not found.  Not saving time zone information.
+2026-12-22 23:17:53.377076753 [INFO] Finished
+2026-12-22 23:17:53.377114628 [TIMING] src/mjolnir/graphbuilder.cc::BuildLocalTiles took 0s
+2026-12-22 23:17:53.377147711 [INFO] Node Count = 59
+2026-12-22 23:17:53.377177920 [INFO] Directed Edge Count = 138
+2026-12-22 23:17:53.377207836 [INFO] EdgeInfo Count = 69
+2026-12-22 23:17:53.377238503 [TIMING] src/mjolnir/graphbuilder.cc::Build took 0s
+2026-12-22 23:17:53.377272211 [INFO] Importing Bike Share stations
+2026-12-22 23:17:53.377593461 [INFO] Adding 1 bike share stations to 1 local graphs with 8 thread(s)
+2026-12-22 23:17:53.378843878 [INFO] Projection Finished - Projection of 1 bike station  took 0 secs
+2026-12-22 23:17:53.379240920 [INFO] Storing local tile data with bss nodes, tile id: 759649
+2026-12-22 23:17:53.381109753 [INFO] Added: 4 edges
+2026-12-22 23:17:53.381330420 [INFO] Tile id: 759649 It took 0 seconds to create edges. Now storing local tile data with new edges
+2026-12-22 23:17:53.381770336 [TIMING] src/mjolnir/bssbuilder.cc::Build took 0s
+[       OK ] GraphParser.TestImportBssNode (30 ms)
+[----------] 8 tests from GraphParser (245 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (245 ms total)
+[  PASSED  ] 8 tests.

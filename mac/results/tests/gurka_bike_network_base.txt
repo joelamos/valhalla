@@ -1,0 +1,254 @@
+Running main() from /work/src/third_party/googletest/googletest/src/gtest_main.cc
+[==========] Running 18 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 18 tests from RouteRelations/BikeNetwork
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/BicycleAndFoot
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/work/src/test/gurka/test_bike_network.cc:50: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected_mask
+    Which is: 2
+AB
+
+/work/src/test/gurka/test_bike_network.cc:51: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected_mask != 0
+    Which is: true
+AB
+
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/BicycleAndFoot (118 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/ReversedRouteOrder
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/work/src/test/gurka/test_bike_network.cc:50: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected_mask
+    Which is: 2
+AB
+
+/work/src/test/gurka/test_bike_network.cc:51: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected_mask != 0
+    Which is: true
+AB
+
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/ReversedRouteOrder (106 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/NetworkListOnly
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/work/src/test/gurka/test_bike_network.cc:50: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected_mask
+    Which is: 2
+AB
+
+/work/src/test/gurka/test_bike_network.cc:51: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected_mask != 0
+    Which is: true
+AB
+
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/NetworkListOnly (110 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/RouteListOnly
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/work/src/test/gurka/test_bike_network.cc:50: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected_mask
+    Which is: 1
+AB
+
+/work/src/test/gurka/test_bike_network.cc:51: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected_mask != 0
+    Which is: true
+AB
+
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/RouteListOnly (111 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/LocalAndRegional
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/work/src/test/gurka/test_bike_network.cc:50: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected_mask
+    Which is: 6
+AB
+
+/work/src/test/gurka/test_bike_network.cc:51: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected_mask != 0
+    Which is: true
+AB
+
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/LocalAndRegional (102 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/BicycleAndMtbRoutes
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/work/src/test/gurka/test_bike_network.cc:50: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected_mask
+    Which is: 10
+AB
+
+/work/src/test/gurka/test_bike_network.cc:51: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected_mask != 0
+    Which is: true
+AB
+
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/BicycleAndMtbRoutes (103 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/RegionalAndMtbNetworks
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/work/src/test/gurka/test_bike_network.cc:50: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected_mask
+    Which is: 10
+AB
+
+/work/src/test/gurka/test_bike_network.cc:51: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected_mask != 0
+    Which is: true
+AB
+
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/RegionalAndMtbNetworks (103 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/MtbAndHiking
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/work/src/test/gurka/test_bike_network.cc:50: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected_mask
+    Which is: 8
+AB
+
+/work/src/test/gurka/test_bike_network.cc:51: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected_mask != 0
+    Which is: true
+AB
+
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/MtbAndHiking (106 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/BicycleOnWalkingNetwork
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/BicycleOnWalkingNetwork (116 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/MtbOnWalkingNetwork
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/work/src/test/gurka/test_bike_network.cc:50: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected_mask
+    Which is: 8
+AB
+
+/work/src/test/gurka/test_bike_network.cc:51: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected_mask != 0
+    Which is: true
+AB
+
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/MtbOnWalkingNetwork (132 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/MtbWithoutNetwork
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/MtbWithoutNetwork (152 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/WhitespaceAndDuplicates
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/work/src/test/gurka/test_bike_network.cc:50: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected_mask
+    Which is: 2
+AB
+
+/work/src/test/gurka/test_bike_network.cc:51: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected_mask != 0
+    Which is: true
+AB
+
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/WhitespaceAndDuplicates (143 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/WholeRouteValue
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/WholeRouteValue (158 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/WholeNetworkValue
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/WholeNetworkValue (197 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/SingleRegionalRoute
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/SingleRegionalRoute (122 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/SingleMtbNetwork
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/SingleMtbNetwork (108 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/SingleMtbRoute
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/SingleMtbRoute (105 ms)
+[ RUN      ] RouteRelations/BikeNetwork.MatchesSeparateRelations/SingleFootRoute
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] RouteRelations/BikeNetwork.MatchesSeparateRelations/SingleFootRoute (105 ms)
+[----------] 18 tests from RouteRelations/BikeNetwork (2206 ms total)
+
+[----------] Global test environment tear-down
+[==========] 18 tests from 1 test suite ran. (2206 ms total)
+[  PASSED  ] 8 tests.
+[  FAILED  ] 10 tests, listed below:
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/BicycleAndFoot
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/ReversedRouteOrder
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/NetworkListOnly
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/RouteListOnly
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/LocalAndRegional
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/BicycleAndMtbRoutes
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/RegionalAndMtbNetworks
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/MtbAndHiking
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/MtbOnWalkingNetwork
+[  FAILED  ] RouteRelations/BikeNetwork.MatchesSeparateRelations/WhitespaceAndDuplicates
+
+10 FAILED TESTS

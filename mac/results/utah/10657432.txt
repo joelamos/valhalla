@@ -1,0 +1,5 @@
+relation 10657432 {"name": "Bonneville Shoreline Trail", "type": "route", "route": "bicycle;foot", "network": "rcn;rwn"}, 561 different member ways
+upstream: 546 ways found for bicycles, 27 in a bike network, 6 in a regional one
+patched: 546 ways found for bicycles, 546 in a bike network, 546 in a regional one
+way 10075775, upstream: edge.bike_network false, edge_info.bike_network {"national": false, "regional": false, "local": false, "mountain": false}
+way 10075775, patched: edge.bike_network true, edge_info.bike_network {"national": false, "regional": true, "local": false, "mountain": false}
