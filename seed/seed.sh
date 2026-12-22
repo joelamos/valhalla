@@ -1,9 +1,8 @@
 #!/usr/bin/env bash
-# seed.sh <repeat|compare|split|conflicts> <extract>: strict comparisons without the randomness of the build
+# seed.sh <repeat|compare|split> <extract>: strict comparisons without the randomness of the build
 # repeat:    upstream twice, a control that nothing else is random
 # compare:   upstream and the patch
 # split:     upstream on separate relations and the patch on the original
-# conflicts: the ways and nodes whose result depends on the order of their tags
 set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
 . "$here/../scripts/config.sh"
@@ -28,7 +27,4 @@ case $1 in
   split)
     build patched t_patched
     LD_PRELOAD=/tmp/fixed_seed.so bash "$S/split.sh" "$pbf" "$2-fixed" ;;
-  conflicts)
-    osmium tags-filter -O "$pbf" n/bollard=removable n/stop=minor n/give_way=minor w/turn:lanes:forward -o /tmp/candidates.osm.pbf
-    python3 "$here/conflicts.py" /tmp/candidates.osm.pbf "$here/../results/$2/$2-seed-tiles.txt" | tee "$OUT/$2-tag-conflicts.txt" ;;
 esac

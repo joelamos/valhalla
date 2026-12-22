@@ -2,5 +2,6 @@
 cost: 1933 lower, 1063 same, 1 higher
 different path: 110
 cost reduction where lower: median 0.43 %, max 1.84 %
-base: median 1.803 ms per route, range 1.762 to 1.823
-patched: median 1.797 ms per route, range 1.770 to 1.896
+higher cost: {"locations": [{"lat": 43.150129, "lon": -71.378493}, {"lat": 43.150673, "lon": -71.372326}], "a": {"shape": "gnthqAborcgCdFYzD`EjC`DhDGpCeAEkHyAeOXmAnJsCkBgY{CiMmE}DaCkDiDsDgEqCmDkIyA_CoD_IcB}JmEqDgDeEiGgFkFmIeF{HoD}AgDgEmFDaHEmE_Ce@cCW}MgLiKJyBnEPa@qCaAkElBoEvCuDvCiFvEkCz@}DqFhAGqBvEyHxCgErC{INiN_DwUXkDb@yEdC{HjEoBpD}@~JkHdGcIjCkC", "cost": 453.295, "time": 256.741, "length": 0.782}, "b": {"shape": "gnthqAborcgCdFYzD`EjC`DhDGpCeAEkHyAeOXmAnJsCkBgY{CiMmE}DaCkDiDsDgEqCmDkIyA_CoD_IcB}JmEqDgDeEiGgFkFmIeF{HoD}AgDgEmFDaHEmE_Ce@cCW}MgLiKJyBnEPa@qCaAkElBoEvCuDvCiFvEkCz@}DqFhAGqBvEyHxCgErC{INiN_DwUXkDb@yEdC{HjEoBpD}@~JkHdGcIjCkC", "cost": 455.802, "time": 256.741, "length": 0.782}}
+base: median 1.615 ms per route, range 1.595 to 1.634
+patched: median 1.613 ms per route, range 1.593 to 1.632

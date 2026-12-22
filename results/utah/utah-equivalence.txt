@@ -1,21 +1,6 @@
 59 relations replaced by 126, new ids from 23135195
-other bytes differ in "0/002/806.gph"
-other bytes differ in "0/002/896.gph"
-other bytes differ in "0/002/897.gph"
-other bytes differ in "1/045/786.gph"
-other bytes differ in "1/046/867.gph"
-other bytes differ in "1/046/868.gph"
-other bytes differ in "1/047/227.gph"
-other bytes differ in "1/047/228.gph"
-other bytes differ in "2/000/731/785.gph"
-other bytes differ in "2/000/749/073.gph"
-other bytes differ in "2/000/750/513.gph"
-other bytes differ in "2/000/751/951.gph"
-other bytes differ in "2/000/751/952.gph"
-other bytes differ in "2/000/753/392.gph"
-other bytes differ in "2/000/754/832.gph"
 tiles: 496 (306141960 bytes), 12 of them without edges
-tiles with any difference outside the bike network fields: 15
+tiles with any difference outside the bike network fields: 0
 tiles with a changed bike network: 0
 directed edges: 3506766
 in a bike network: 36763 -> 36763

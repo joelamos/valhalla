@@ -1,7 +1,8 @@
+other bytes differ in "2/000/731/785.gph"
 other bytes differ in "2/000/731/804.gph"
 other bytes differ in "2/000/736/105.gph"
 tiles: 496 (306141960 bytes), 12 of them without edges
-tiles with any difference outside the bike network fields: 2
+tiles with any difference outside the bike network fields: 3
 tiles with a changed bike network: 1
 directed edges: 3506766
 in a bike network: 32996 -> 32995

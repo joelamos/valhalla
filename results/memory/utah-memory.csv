@@ -1,0 +1,21 @@
+what,round,side,wall_s,peak_heap_kb,peak_at_s,last_log_line
+full-build,1,patched,28.7,1459424,16,2026-12-22 12:25:28.214226361 [INFO] Disabled default speeds assignment from config
+full-build,1,base,29.1,1479048,17,2026-12-22 12:25:57.486871019 [INFO] Disabled default speeds assignment from config
+full-build,2,base,28.5,1483856,16,2026-12-22 12:26:26.601970613 [INFO] Disabled default speeds assignment from config
+full-build,2,patched,28.1,1483056,16,2026-12-22 12:26:54.825462369 [INFO] Disabled default speeds assignment from config
+full-build,3,patched,28.5,1433668,15,2026-12-22 12:27:22.813692558 [INFO] Disabled default speeds assignment from config
+full-build,3,base,28.8,1522100,16,2026-12-22 12:27:51.650867876 [INFO] Disabled default speeds assignment from config
+full-build,4,base,28.5,1482896,16,2026-12-22 12:28:20.639711481 [INFO] Disabled default speeds assignment from config
+full-build,4,patched,28.5,1545360,16,2026-12-22 12:28:48.938808659 [INFO] Disabled default speeds assignment from config
+full-build,5,patched,27.8,1427084,16,2026-12-22 12:29:17.534712267 [INFO] Disabled default speeds assignment from config
+full-build,5,base,29.3,1469556,16,2026-12-22 12:29:45.617413705 [INFO] Disabled default speeds assignment from config
+full-build,6,base,28.8,1437104,16,2026-12-22 12:30:14.928599221 [INFO] Disabled default speeds assignment from config
+full-build,6,patched,28.2,1328192,27,2026-12-22 12:30:53.997346866 [INFO] Validating; finishing and binning tiles...
+full-build,7,patched,28.6,1389424,16,2026-12-22 12:31:12.351010440 [INFO] Disabled default speeds assignment from config
+full-build,7,base,28.7,1398940,16,2026-12-22 12:31:40.956296495 [INFO] Disabled default speeds assignment from config
+full-build,8,base,28.8,1465848,16,2026-12-22 12:32:09.997569380 [INFO] Disabled default speeds assignment from config
+full-build,8,patched,28.7,1471072,16,2026-12-22 12:32:38.507906600 [INFO] Disabled default speeds assignment from config
+full-build,9,patched,28.4,1410580,16,2026-12-22 12:33:07.529415625 [INFO] Disabled default speeds assignment from config
+full-build,9,base,29.3,1256872,16,2026-12-22 12:33:35.810961889 [INFO] Disabled default speeds assignment from config
+full-build,10,base,28.5,1434720,16,2026-12-22 12:34:05.103621474 [INFO] Disabled default speeds assignment from config
+full-build,10,patched,29.1,1458632,16,2026-12-22 12:34:34.046671197 [INFO] Disabled default speeds assignment from config

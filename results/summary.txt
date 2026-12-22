@@ -1,0 +1,10 @@
+Germany, full build, wall time: 19 pairs. upstream median 1104 (834 to 1258) s, patch median 1149 (808 to 1272) s. patch slower or larger in 11, mean difference +2.5 %, median +1.0 %, p = 0.18
+Germany, full build, wall time, without the first pair of each job: 12 pairs. upstream median 1093 (834 to 1197) s, patch median 1132 (808 to 1170) s. patch slower or larger in 7, mean difference +0.5 %, median +0.9 %, p = 0.70
+Germany, full build, CPU time: 12 pairs. upstream median 1946 (1558 to 2163) s, patch median 2007 (1568 to 2148) s. patch slower or larger in 8, mean difference +1.5 %, median +1.3 %, p = 0.21
+Germany, full build, CPU time, without the first pair of each job: 8 pairs. upstream median 1964 (1558 to 2163) s, patch median 2017 (1577 to 2148) s. patch slower or larger in 4, mean difference +0.9 %, median +0.6 %, p = 0.67
+Germany, relation stage, wall time: 50 pairs. upstream median 20.3 (19.5 to 21.3) s, patch median 20.3 (19.6 to 20.9) s. patch slower or larger in 30, mean difference -0.0 %, median +0.1 %
+Germany, relation stage, peak heap: 10 pairs. upstream median 425 (403 to 432) MB, patch median 425 (411 to 433) MB. patch slower or larger in 5, mean difference +0.0 %, median +0.3 %, p = 0.98
+Germany, full build, peak heap: 7 pairs. upstream median 5.96 (5.28 to 6.95) GB, patch median 6.49 (5.56 to 6.99) GB. patch slower or larger in 3, mean difference +6.0 %, median -3.3 %, p = 0.41
+Utah, full build, peak heap: 10 pairs. upstream median 1.47 (1.26 to 1.52) GB, patch median 1.45 (1.33 to 1.55) GB. patch slower or larger in 4, mean difference +0.0 %, median -0.4 %, p = 0.99
+utah, full build, wall time: 6 pairs. upstream median 36.5 (34.2 to 37.1) s, patch median 35.7 (34.5 to 37.6) s. patch slower or larger in 2, mean difference -1.3 %, median -0.8 %, p = 0.47
+new-hampshire, full build, wall time: 6 pairs. upstream median 14.1 (13.8 to 14.5) s, patch median 14.2 (14.0 to 14.5) s. patch slower or larger in 4, mean difference +0.3 %, median +0.3 %, p = 0.66

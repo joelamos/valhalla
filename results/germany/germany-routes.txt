@@ -2,5 +2,5 @@
 cost: 1997 lower, 1003 same, 0 higher
 different path: 189
 cost reduction where lower: median 0.16 %, max 1.86 %
-base: median 5.333 ms per route, range 5.322 to 5.397
-patched: median 5.339 ms per route, range 5.290 to 5.469
+base: median 7.824 ms per route, range 7.721 to 8.043
+patched: median 7.823 ms per route, range 7.713 to 7.966

@@ -1,0 +1,12 @@
+== germany
+316 member ways without a change
+   265 already in this network by a relation with single values
+    51 not in the extract
+== utah
+9 member ways without a change
+     8 already in this network by a relation with single values
+     1 access=discouraged
+     0 not in the extract
+== new-hampshire
+0 member ways without a change
+     0 not in the extract
