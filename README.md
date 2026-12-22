@@ -47,7 +47,7 @@ The 6 ways are also in other relations with single values. Bicycle costing prefe
 | Edges with another network than the tags call for | 0 | 0 | 0 |
 | Size of the tiles, both sides | 5,281,864,880 bytes | 306,141,960 bytes | 136,622,224 bytes |
 
-An edge counts as changed if its flag or one of its four networks changes, so more edges change than join a network. Ways in these relations that don't change [already have the network or have no edges](results/unchanged.txt): they are in another relation with single values, are closed (`access=discouraged`) or are not in the extract. 38 of the changed edges are shortcuts. They have no way id, so they are only checked for losses.
+An edge counts as changed if its flag or one of its four networks changes, so more edges change than join a network. Ways in these relations that don't change [already have the network or have no edges](results/unchanged.txt): they are in another relation with single values, are closed (`access=discouraged`) or are not in the extract. 38 of the changed edges are shortcuts. They have no way id, so `explain_changes.py` only checks them for losses. The next comparison covers them too.
 
 **Equivalence.** [`split_relations.py`](scripts/split_relations.py) replaces every relation with a list by the separate relations it stands for. Upstream's tiles from that file and the patched tiles from the original have the same bike network on every edge.
 
