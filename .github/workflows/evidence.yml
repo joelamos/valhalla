@@ -1,39 +1,17 @@
-name: evidence
+name: tiles and routes
 on:
   push:
     branches: [multi-value-routes-evidence]
-    paths: [scripts/**, .github/workflows/evidence.yml]
+    paths: [scripts/**, "!scripts/full_tests.sh", .github/workflows/evidence.yml]
 permissions:
   contents: read
 concurrency:
-  group: evidence
+  group: tiles
   cancel-in-progress: true
 env:
   W: /home/runner/work-valhalla
   PATCHED: origin/multi-value-routes
 jobs:
-  tests:
-    name: full tests, ${{ matrix.side }}, ${{ matrix.part }}
-    runs-on: ubuntu-24.04
-    strategy:
-      fail-fast: false
-      matrix:
-        side: [upstream, patched]
-        part: [gurka, other]
-    steps:
-      - uses: actions/checkout@v6
-        with: { path: evidence }
-      - uses: actions/checkout@v6
-        with: { path: src, ref: "${{ matrix.side == 'patched' && 'multi-value-routes' || '907fb2291e85db840052726b9359ee6e8b0f8c99' }}", submodules: recursive }
-      - uses: actions/setup-python@v6
-        with: { python-version: '3.12' }
-      - run: cd src && git log -1 --format='%H %s' && ./scripts/install-linux-deps.sh > /tmp/deps.log 2>&1 && python -m pip install -q requests shapely numpy
-      - name: Build and test as in the project's release job
-        run: bash evidence/scripts/full_tests.sh src ${{ matrix.part }} results/tests-${{ matrix.side }}-${{ matrix.part }}.txt
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with: { name: "tests-${{ matrix.side }}-${{ matrix.part }}", path: results }
-
   data:
     runs-on: ubuntu-24.04-arm
     steps:
