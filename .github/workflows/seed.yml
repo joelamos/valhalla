@@ -1,4 +1,4 @@
-name: comparison with a fixed tile order
+name: comparison with fixed random numbers
 on:
   push:
     branches: [multi-value-routes-evidence]
