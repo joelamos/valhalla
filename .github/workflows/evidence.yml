@@ -1,0 +1,89 @@
+name: evidence
+on:
+  push:
+    branches: [multi-value-routes-evidence]
+    paths: [scripts/**, .github/workflows/evidence.yml]
+permissions:
+  contents: read
+concurrency:
+  group: evidence
+  cancel-in-progress: true
+env:
+  W: /home/runner/work-valhalla
+  PATCHED: origin/multi-value-routes
+jobs:
+  tests:
+    name: full tests, ${{ matrix.side }}, ${{ matrix.part }}
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [upstream, patched]
+        part: [gurka, other]
+    steps:
+      - uses: actions/checkout@v6
+        with: { path: evidence }
+      - uses: actions/checkout@v6
+        with: { path: src, ref: "${{ matrix.side == 'patched' && 'multi-value-routes' || '907fb2291e85db840052726b9359ee6e8b0f8c99' }}", submodules: recursive }
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - run: cd src && git log -1 --format='%H %s' && ./scripts/install-linux-deps.sh > /tmp/deps.log 2>&1 && python -m pip install -q requests shapely numpy
+      - name: Build and test as in the project's release job
+        run: bash evidence/scripts/full_tests.sh src ${{ matrix.part }} results/tests-${{ matrix.side }}-${{ matrix.part }}.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "tests-${{ matrix.side }}-${{ matrix.part }}", path: results }
+
+  data:
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/cache@v4
+        with: { path: /home/runner/work-valhalla/data, key: extracts-261221 }
+      - run: |
+          for f in north-america/us/utah/utah north-america/us/new-hampshire/new-hampshire europe/germany/germany; do
+            bash scripts/fetch.sh $f-261221.osm.pbf; done
+
+  build:
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@v6
+        with: { path: evidence }
+      - uses: actions/checkout@v6
+        with: { path: src, ref: multi-value-routes, fetch-depth: 0 }
+      - run: cd src && ./scripts/install-linux-deps.sh > /tmp/deps.log 2>&1 || { tail -30 /tmp/deps.log; exit 1; }
+      - run: bash evidence/scripts/build.sh src
+      - run: tar -C $W -czf binaries.tgz base patched compare_tiles valhalla_build_config
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: build, path: "binaries.tgz\nresults" }
+
+  tiles:
+    name: ${{ matrix.name }}
+    needs: [data, build]
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: states, cmd: "states.sh" }
+          - { name: germany-1, cmd: "germany.sh base patched" }
+          - { name: germany-2, cmd: "germany.sh patched base" }
+          - { name: germany-split, cmd: "germany_split.sh" }
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/cache/restore@v4
+        with: { path: /home/runner/work-valhalla/data, key: extracts-261221, fail-on-cache-miss: true }
+      - uses: actions/download-artifact@v4
+        with: { name: build, path: bin }
+      - run: |
+          curl -sSfL https://raw.githubusercontent.com/valhalla/valhalla/907fb2291e85db840052726b9359ee6e8b0f8c99/scripts/install-linux-deps.sh -o /tmp/deps.sh
+          bash /tmp/deps.sh > /tmp/deps.log 2>&1 || { tail -30 /tmp/deps.log; exit 1; }
+          sudo apt-get install -y -q time jq osmium-tool > /dev/null
+          pip install -q --break-system-packages osmium==4.4.0
+          tar -C $W -xzf bin/binaries.tgz; lscpu | grep "Model name\|^CPU(s)"; free -g | head -2; df -h $W | tail -1
+      - run: bash scripts/${{ matrix.cmd }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "${{ matrix.name }}", path: results }
