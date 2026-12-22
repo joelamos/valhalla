@@ -18,7 +18,7 @@ for o in osmium.FileProcessor(sys.argv[1], osmium.osm.RELATION):
     t = {x.k: x.v for x in o.tags}
     if t.get("type") != "route" or not {"bicycle", "mtb"} & set(tokens(t.get("route"))):
         continue
-    for m in o.members:
+    for m in (m for m in o.members if m.type == "w"):
         for r in tokens(t["route"]) if listed(t) else [t["route"]]:
             for n in tokens(t.get("network")) if listed(t) else [t.get("network")]:
                 (gain if listed(t) else old)[m.ref] |= single(r, n)
@@ -41,6 +41,7 @@ for w in osmium.FileProcessor(sys.argv[1], osmium.osm.WAY).with_filter(osmium.fi
         reason = "other"
         print(w.id, "needs", gain[w.id], "has", old[w.id] | own, t)
     reasons[reason] += 1
+reasons["not in the extract"] = len(left) - sum(reasons.values())
 print(len(left), "member ways without a change")
 for r, n in reasons.most_common():
     print(f"  {n:4} {r}")
