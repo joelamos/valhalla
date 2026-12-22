@@ -1,0 +1,20 @@
+other bytes differ in "1/050/946.gph"
+other bytes differ in "2/000/795/646.gph"
+other bytes differ in "2/000/805/719.gph"
+other bytes differ in "2/000/815/789.gph"
+other bytes differ in "2/000/821/573.gph"
+other bytes differ in "2/000/824/435.gph"
+tiles: 1151 (5281864880 bytes), 218 of them without edges
+tiles with any difference outside the bike network fields: 6
+tiles with a changed bike network: 11
+directed edges: 61655428
+in a bike network: 4577340 -> 4578718
+edges with a changed bike network: 1626
+edges that lost a network: 0
+edges where flag and mask disagree: 186643 -> 186641
+  mask 0 -> 0: 2
+  mask 0 -> 4: 1372
+  mask 1 -> 5: 48
+  mask 2 -> 6: 152
+  mask 3 -> 7: 46
+  mask 4 -> 4: 6

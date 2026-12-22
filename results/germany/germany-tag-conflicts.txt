@@ -1,0 +1,30 @@
+node type: 40 conflicts in the extract
+turn lanes: 12 conflicts in the extract
+level 2 tiles with a conflict: 35
+
+1/050/946: 1
+  turn lanes: way 558359843 highway=secondary turn:lanes=left|through|through;right turn:lanes:forward=left|through
+
+2/000/795/646: 4
+  node type: node 417011043 gate/parking: barrier=lift_gate amenity=parking
+  node type: node 4228712702 bollard/gate: barrier=lift_gate bollard=removable
+  turn lanes: way 102854353 highway=residential turn:lanes=left|through;right turn:lanes:forward=left;through|right
+  turn lanes: way 849718509 highway=residential turn:lanes=left|through;right turn:lanes:forward=left;through|right
+
+2/000/805/719: 3
+  node type: node 243073302 gate/parking: barrier=lift_gate amenity=parking
+  node type: node 4815329324 building_entrance/gate: barrier=gate entrance=yes indoor=yes
+  node type: node 4815329326 building_entrance/gate: barrier=gate entrance=yes indoor=yes
+
+2/000/815/789: 2
+  node type: node 1256350241 gate/parking: barrier=gate amenity=parking
+  node type: node 1256350247 gate/parking: barrier=gate amenity=parking
+
+2/000/821/573: 1
+  node type: node 8728820490 gate/parking: barrier=gate amenity=parking
+
+2/000/824/435: 2
+  turn lanes: way 1557819735 highway=unclassified turn:lanes=left|through;right turn:lanes:forward=left;through|right
+  turn lanes: way 1579764071 highway=unclassified turn:lanes=left|through;right turn:lanes:forward=left;through|right
+
+tiles without a conflict: 0

@@ -1,0 +1,17 @@
+what,round,side,wall_s,peak_heap_kb,peak_at_s,last_log_line
+relation-stage,1,patched,20.0,430684,20,2026-12-22 11:58:58.039282932 [INFO] Write OSMData to temp files
+relation-stage,1,base,20.4,427340,20,2026-12-22 11:59:18.427766687 [INFO] Write OSMData to temp files
+relation-stage,2,base,20.0,420392,20,2026-12-22 11:59:38.480109203 [INFO] Write OSMData to temp files
+relation-stage,2,patched,20.1,419552,20,2026-12-22 11:59:58.650978970 [INFO] Write OSMData to temp files
+relation-stage,3,patched,20.4,411072,20,2026-12-22 12:00:19.081700771 [INFO] Write OSMData to temp files
+relation-stage,3,base,20.0,429856,20,2026-12-22 12:00:39.139247507 [INFO] Write OSMData to temp files
+relation-stage,4,base,20.5,419948,20,2026-12-22 12:00:59.585641367 [INFO] Write OSMData to temp files
+relation-stage,4,patched,20.4,432824,20,2026-12-22 12:01:20.036675425 [INFO] Write OSMData to temp files
+relation-stage,5,patched,20.3,427084,20,2026-12-22 12:01:40.400543439 [INFO] Write OSMData to temp files
+relation-stage,5,base,20.3,403036,20,2026-12-22 12:02:00.745187477 [INFO] Write OSMData to temp files
+full-build,1,patched,1166.1,6789772,1098,2026-12-22 12:19:21.980809490 [INFO] Validating; finishing and binning tiles...
+full-build,1,base,1053.8,5439932,957,2026-12-22 12:37:22.655974474 [INFO] Adding complex turn restrictions at level 0
+full-build,2,base,1081.3,6794504,1047,2026-12-22 12:54:54.463022933 [INFO] Validating; finishing and binning tiles...
+full-build,2,patched,1090.1,5962676,1067,2026-12-22 13:13:21.730480930 [INFO] Validating; finishing and binning tiles...
+full-build,3,patched,1115.6,6490596,1065,2026-12-22 13:31:43.381609220 [INFO] Validating; finishing and binning tiles...
+full-build,3,base,1104.6,6953780,1059,2026-12-22 13:50:08.153252024 [INFO] Validating; finishing and binning tiles...

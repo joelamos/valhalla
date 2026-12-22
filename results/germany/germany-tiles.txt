@@ -1,0 +1,48 @@
+other bytes differ in "0/003/106.gph"
+other bytes differ in "0/003/107.gph"
+other bytes differ in "0/003/196.gph"
+other bytes differ in "0/003/197.gph"
+other bytes differ in "0/003/198.gph"
+other bytes differ in "1/050/588.gph"
+other bytes differ in "1/050/946.gph"
+other bytes differ in "1/050/947.gph"
+other bytes differ in "1/050/953.gph"
+other bytes differ in "1/051/311.gph"
+other bytes differ in "1/051/668.gph"
+other bytes differ in "1/051/670.gph"
+other bytes differ in "2/000/794/191.gph"
+other bytes differ in "2/000/795/646.gph"
+other bytes differ in "2/000/795/648.gph"
+other bytes differ in "2/000/797/087.gph"
+other bytes differ in "2/000/801/393.gph"
+other bytes differ in "2/000/801/408.gph"
+other bytes differ in "2/000/802/834.gph"
+other bytes differ in "2/000/804/284.gph"
+other bytes differ in "2/000/805/718.gph"
+other bytes differ in "2/000/805/719.gph"
+other bytes differ in "2/000/807/152.gph"
+other bytes differ in "2/000/810/044.gph"
+other bytes differ in "2/000/811/476.gph"
+other bytes differ in "2/000/812/908.gph"
+other bytes differ in "2/000/812/934.gph"
+other bytes differ in "2/000/815/789.gph"
+other bytes differ in "2/000/815/807.gph"
+other bytes differ in "2/000/817/242.gph"
+other bytes differ in "2/000/817/248.gph"
+other bytes differ in "2/000/821/573.gph"
+other bytes differ in "2/000/823/006.gph"
+other bytes differ in "2/000/828/759.gph"
+tiles: 1151 (5281864880 bytes), 218 of them without edges
+tiles with any difference outside the bike network fields: 34
+tiles with a changed bike network: 11
+directed edges: 61655428
+in a bike network: 4577340 -> 4578718
+edges with a changed bike network: 1626
+edges that lost a network: 0
+edges where flag and mask disagree: 186643 -> 186641
+  mask 0 -> 0: 2
+  mask 0 -> 4: 1372
+  mask 1 -> 5: 48
+  mask 2 -> 6: 152
+  mask 3 -> 7: 46
+  mask 4 -> 4: 6

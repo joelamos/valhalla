@@ -1,0 +1,23 @@
+name: tags that set the same field
+on:
+  push:
+    branches: [multi-value-routes-evidence]
+    paths: [conflicts/**, .github/workflows/conflicts.yml]
+permissions: {}
+env:
+  W: /home/runner/work-valhalla
+jobs:
+  conflicts:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/cache/restore@v4
+        with: { path: /home/runner/work-valhalla/data, key: extracts-261221, fail-on-cache-miss: true }
+      - run: |
+          sudo apt-get update -q > /dev/null && sudo apt-get install -y -q osmium-tool > /dev/null
+          pip install -q --break-system-packages osmium==4.4.0
+      - run: OUT=$PWD/out bash conflicts/conflicts.sh germany
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: conflicts, path: out }

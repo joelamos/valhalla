@@ -1,0 +1,257 @@
+Running main() from /home/runner/work/valhalla/valhalla/src/third_party/googletest/googletest/src/gtest_main.cc
+[==========] Running 18 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 4 tests from SingleValues/BikeNetwork
+[ RUN      ] SingleValues/BikeNetwork.ListMatchesSeparateRelations/0
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] SingleValues/BikeNetwork.ListMatchesSeparateRelations/0 (193 ms)
+[ RUN      ] SingleValues/BikeNetwork.ListMatchesSeparateRelations/1
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] SingleValues/BikeNetwork.ListMatchesSeparateRelations/1 (169 ms)
+[ RUN      ] SingleValues/BikeNetwork.ListMatchesSeparateRelations/2
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] SingleValues/BikeNetwork.ListMatchesSeparateRelations/2 (171 ms)
+[ RUN      ] SingleValues/BikeNetwork.ListMatchesSeparateRelations/3
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] SingleValues/BikeNetwork.ListMatchesSeparateRelations/3 (168 ms)
+[----------] 4 tests from SingleValues/BikeNetwork (703 ms total)
+
+[----------] 14 tests from Lists/BikeNetwork
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/0
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:52: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected
+    Which is: 2
+AB
+
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:53: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected != 0
+    Which is: true
+AB
+
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/0, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 0C-00 00-00 00-00 00-00 62-69 63-79 63-6C 65-3B 66-6F 6F-74 00-00 00-00 70-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 72-63 6E-3B 72-77 6E-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 02-00 00-00 4F-53 53-5F> (186 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/1
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:52: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected
+    Which is: 2
+AB
+
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:53: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected != 0
+    Which is: true
+AB
+
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/1, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 0C-00 00-00 00-00 00-00 66-6F 6F-74 3B-62 69-63 79-63 6C-65 00-00 00-00 70-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 72-63 6E-3B 72-77 6E-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 02-00 00-00 4F-53 53-5F> (169 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/2
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:52: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected
+    Which is: 2
+AB
+
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:53: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected != 0
+    Which is: true
+AB
+
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/2, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 62-69 63-79 63-6C 65-00 79-63 6C-65 00-00 00-00 70-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 72-63 6E-3B 72-77 6E-00 61-20 76-6F 6C-74 61-20 00-9B B6-CC 9F-AB 00-00 40-9B B6-CC 9F-AB 00-00 40-9B B6-CC 9F-AB 00-00 02-00 00-00 4F-53 53-5F> (170 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/3
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:52: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected
+    Which is: 1
+AB
+
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:53: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected != 0
+    Which is: true
+AB
+
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/3, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 0C-00 00-00 00-00 00-00 62-69 63-79 63-6C 65-3B 66-6F 6F-74 00-00 00-00 70-6F B6-CC 9F-AB 00-00 03-00 00-00 00-00 00-00 6E-63 6E-00 72-77 6E-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 01-00 00-00 4F-53 53-5F> (169 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/4
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:52: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected
+    Which is: 6
+AB
+
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:53: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected != 0
+    Which is: true
+AB
+
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/4, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 62-69 63-79 63-6C 65-00 66-6F 6F-74 00-00 00-00 70-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 6C-63 6E-3B 72-63 6E-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 06-00 00-00 4F-53 53-5F> (170 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/5
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:52: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected
+    Which is: 10
+AB
+
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:53: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected != 0
+    Which is: true
+AB
+
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/5, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 0B-00 00-00 00-00 00-00 62-69 63-79 63-6C 65-3B 6D-74 62-00 00-00 00-00 70-6F B6-CC 9F-AB 00-00 03-00 00-00 00-00 00-00 72-63 6E-00 72-63 6E-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 0A-00 00-00 4F-53 53-5F> (185 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/6
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:52: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected
+    Which is: 10
+AB
+
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:53: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected != 0
+    Which is: true
+AB
+
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/6, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 62-69 63-79 63-6C 65-00 6D-74 62-00 00-00 00-00 70-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 72-63 6E-3B 6D-74 62-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 0A-00 00-00 4F-53 53-5F> (175 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/7
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:52: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected
+    Which is: 8
+AB
+
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:53: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected != 0
+    Which is: true
+AB
+
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/7, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 0A-00 00-00 00-00 00-00 6D-74 62-3B 68-69 6B-69 6E-67 00-00 00-00 00-00 70-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 72-63 6E-3B 72-77 6E-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 08-00 00-00 4F-53 53-5F> (169 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/8
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/8 (170 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/9
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:52: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected
+    Which is: 8
+AB
+
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:53: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected != 0
+    Which is: true
+AB
+
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/9, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 0A-00 00-00 00-00 00-00 6D-74 62-3B 68-69 6B-69 6E-67 00-74 00-00 00-00 70-6F B6-CC 9F-AB 00-00 03-00 00-00 00-00 00-00 72-77 6E-00 72-77 6E-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 08-00 00-00 4F-53 53-5F> (169 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/10
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/10 (169 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/11
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:52: Failure
+Expected equality of these values:
+  reader.edgeinfo(edge_id).bike_network()
+    Which is: 0
+  GetParam().expected
+    Which is: 2
+AB
+
+/home/runner/work/valhalla/valhalla/src/test/gurka/test_bike_network.cc:53: Failure
+Expected equality of these values:
+  edge->bike_network()
+    Which is: false
+  GetParam().expected != 0
+    Which is: true
+AB
+
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/11, where GetParam() = 96-byte object <B0-C3 B6-CC 9F-AB 00-00 19-00 00-00 00-00 00-00 19-00 00-00 00-00 00-00 6E-67 00-74 00-00 00-00 E0-C3 B6-CC 9F-AB 00-00 12-00 00-00 00-00 00-00 12-00 00-00 00-00 00-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 02-00 00-00 4F-53 53-5F> (170 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/12
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/12 (171 ms)
+[ RUN      ] Lists/BikeNetwork.ListMatchesSeparateRelations/13
+[          ] generating map PBF at test/data/gurka_bike_network/map.pbf
+[          ] building tiles in test/data/gurka_bike_network
+[       OK ] Lists/BikeNetwork.ListMatchesSeparateRelations/13 (188 ms)
+[----------] 14 tests from Lists/BikeNetwork (2437 ms total)
+
+[----------] Global test environment tear-down
+[==========] 18 tests from 2 test suites ran. (3141 ms total)
+[  PASSED  ] 8 tests.
+[  FAILED  ] 10 tests, listed below:
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/0, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 0C-00 00-00 00-00 00-00 62-69 63-79 63-6C 65-3B 66-6F 6F-74 00-00 00-00 70-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 72-63 6E-3B 72-77 6E-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 02-00 00-00 4F-53 53-5F>
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/1, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 0C-00 00-00 00-00 00-00 66-6F 6F-74 3B-62 69-63 79-63 6C-65 00-00 00-00 70-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 72-63 6E-3B 72-77 6E-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 02-00 00-00 4F-53 53-5F>
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/2, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 62-69 63-79 63-6C 65-00 79-63 6C-65 00-00 00-00 70-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 72-63 6E-3B 72-77 6E-00 61-20 76-6F 6C-74 61-20 00-9B B6-CC 9F-AB 00-00 40-9B B6-CC 9F-AB 00-00 40-9B B6-CC 9F-AB 00-00 02-00 00-00 4F-53 53-5F>
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/3, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 0C-00 00-00 00-00 00-00 62-69 63-79 63-6C 65-3B 66-6F 6F-74 00-00 00-00 70-6F B6-CC 9F-AB 00-00 03-00 00-00 00-00 00-00 6E-63 6E-00 72-77 6E-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 01-00 00-00 4F-53 53-5F>
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/4, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 62-69 63-79 63-6C 65-00 66-6F 6F-74 00-00 00-00 70-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 6C-63 6E-3B 72-63 6E-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 06-00 00-00 4F-53 53-5F>
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/5, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 0B-00 00-00 00-00 00-00 62-69 63-79 63-6C 65-3B 6D-74 62-00 00-00 00-00 70-6F B6-CC 9F-AB 00-00 03-00 00-00 00-00 00-00 72-63 6E-00 72-63 6E-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 0A-00 00-00 4F-53 53-5F>
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/6, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 62-69 63-79 63-6C 65-00 6D-74 62-00 00-00 00-00 70-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 72-63 6E-3B 6D-74 62-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 0A-00 00-00 4F-53 53-5F>
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/7, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 0A-00 00-00 00-00 00-00 6D-74 62-3B 68-69 6B-69 6E-67 00-00 00-00 00-00 70-6F B6-CC 9F-AB 00-00 07-00 00-00 00-00 00-00 72-63 6E-3B 72-77 6E-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 08-00 00-00 4F-53 53-5F>
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/9, where GetParam() = 96-byte object <50-6F B6-CC 9F-AB 00-00 0A-00 00-00 00-00 00-00 6D-74 62-3B 68-69 6B-69 6E-67 00-74 00-00 00-00 70-6F B6-CC 9F-AB 00-00 03-00 00-00 00-00 00-00 72-77 6E-00 72-77 6E-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 08-00 00-00 4F-53 53-5F>
+[  FAILED  ] Lists/BikeNetwork.ListMatchesSeparateRelations/11, where GetParam() = 96-byte object <B0-C3 B6-CC 9F-AB 00-00 19-00 00-00 00-00 00-00 19-00 00-00 00-00 00-00 6E-67 00-74 00-00 00-00 E0-C3 B6-CC 9F-AB 00-00 12-00 00-00 00-00 00-00 12-00 00-00 00-00 00-00 61-20 76-6F 6C-74 61-20 10-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 90-98 B6-CC 9F-AB 00-00 02-00 00-00 4F-53 53-5F>
+
+10 FAILED TESTS

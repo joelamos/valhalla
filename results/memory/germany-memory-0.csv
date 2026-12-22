@@ -1,0 +1,13 @@
+what,round,side,wall_s,peak_heap_kb,peak_at_s,last_log_line
+relation-stage,1,base,20.1,421672,,
+relation-stage,1,patched,20.8,431108,,
+relation-stage,2,patched,20.4,421988,,
+relation-stage,2,base,20.3,431528,,
+relation-stage,3,base,20.2,432412,,
+relation-stage,3,patched,20.3,420468,,
+relation-stage,4,patched,20.3,428264,,
+relation-stage,4,base,20.2,421268,,
+relation-stage,5,base,20.8,431032,,
+relation-stage,5,patched,20.7,413832,,
+full-build,1,base,1258.5,5284516,,
+full-build,1,patched,1139.9,6990044,,

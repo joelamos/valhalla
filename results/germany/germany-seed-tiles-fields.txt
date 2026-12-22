@@ -1,0 +1,7 @@
+1/050/946.gph {'turn lane text offset': 2}
+2/000/795/646.gph {'node': 2, 'deadend': 1, 'turn lane text offset': 4}
+2/000/805/719.gph {'node': 2, 'deadend': 1}
+2/000/815/789.gph {'node': 4, 'deadend': 2}
+2/000/821/573.gph {'node': 2, 'deadend': 1}
+2/000/824/435.gph {'turn lane text offset': 2}
+all: {'turn lane text offset': 8, 'node': 10, 'deadend': 5}

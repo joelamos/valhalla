@@ -1,0 +1,9 @@
+relation 7300836 {"name": "Concord - Lake Sunapee Rail Trail", "type": "route", "route": "foot;bicycle", "network": "rcn;rwn"}, 21 different member ways
+upstream: 21 ways found for bicycles, 0 in a bike network, 0 in a regional one
+patched: 21 ways found for bicycles, 21 in a bike network, 21 in a regional one
+way 358544040, upstream: edge.bike_network false, edge_info.bike_network {"national": false, "regional": false, "local": false, "mountain": false}
+way 358544040, patched: edge.bike_network true, edge_info.bike_network {"national": false, "regional": true, "local": false, "mountain": false}
+3000 requests, 2984 routed by both, 0 routed by only one
+cost: 461 lower, 2523 same, 0 higher
+different path: 1
+cost reduction where lower: median 0.10 %, max 1.07 %
