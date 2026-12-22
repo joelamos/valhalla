@@ -1,4 +1,4 @@
-name: comparison with fixed random numbers
+name: comparison without the randomness of the build
 on:
   push:
     branches: [multi-value-routes-evidence]
@@ -24,6 +24,7 @@ jobs:
           - { name: seed-germany-compare, args: compare germany }
           - { name: seed-germany-split, args: split germany }
           - { name: seed-germany-repeat, args: repeat germany }
+          - { name: seed-germany-conflicts, args: conflicts germany }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/cache/restore@v4
