@@ -10,9 +10,17 @@ env:
   W: /home/runner/work-valhalla
   BINARIES_RUN: 51036925476
 jobs:
-  germany-memory:
+  memory:
+    name: ${{ matrix.name }}
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: utah-memory, extract: utah, stage_rounds: 0, build_rounds: 10 }
+          - { name: germany-memory-1, extract: germany, stage_rounds: 5, build_rounds: 3 }
+          - { name: germany-memory-2, extract: germany, stage_rounds: 0, build_rounds: 3 }
     steps:
       - uses: actions/checkout@v6
       - uses: actions/cache/restore@v4
@@ -25,16 +33,18 @@ jobs:
           tar -C $W -xzf bin/binaries.tgz
       - run: |
           set -euo pipefail
-          mkdir -p results; csv=results/germany-memory.csv; echo "what,round,side,wall_s,peak_heap_kb" > $csv
-          pbf=$W/data/germany-261221.osm.pbf
+          mkdir -p results; csv=results/${{ matrix.name }}.csv; echo "what,round,side,wall_s,peak_heap_kb,peak_at_s,last_log_line" > $csv
+          pbf=$W/data/${{ matrix.extract }}-261221.osm.pbf
           python3 $W/valhalla_build_config --mjolnir-tile-dir $W/mem --mjolnir-tile-extract "" --mjolnir-traffic-extract "" \
             --mjolnir-admin "" --mjolnir-timezone "" --additional-data-elevation "" > /tmp/c.json 2>/dev/null
           run() { # what round side arguments
             rm -rf $W/mem; mkdir -p $W/mem
             LD_LIBRARY_PATH=$W/$3/lib:/usr/local/lib python3 memory/measure.py "$1,$2,$3" $W/$3/bin/valhalla_build_tiles -c /tmp/c.json "${@:4}" $pbf | tee -a $csv; }
-          for r in 1 2 3 4 5; do
-            for s in $([ $((r % 2)) = 1 ] && echo base patched || echo patched base); do run relation-stage $r $s -s parserelations -e parserelations; done; done
-          for s in base patched; do run full-build 1 $s; done
+          rounds() { # what count arguments; the order of the sides changes every round
+            for r in $(seq $2); do
+              for s in $([ $((r % 2)) = 1 ] && echo patched base || echo base patched); do run $1 $r $s "${@:3}"; done; done; }
+          rounds relation-stage ${{ matrix.stage_rounds }} -s parserelations -e parserelations
+          rounds full-build ${{ matrix.build_rounds }}
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: germany-memory, path: results }
+        with: { name: "${{ matrix.name }}", path: "results/*-memory*.csv" }
