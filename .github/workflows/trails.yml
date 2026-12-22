@@ -1,0 +1,38 @@
+name: example trails
+on:
+  push:
+    branches: [multi-value-routes-evidence]
+    paths: [trails/**, .github/workflows/trails.yml]
+permissions:
+  contents: read
+  actions: read # to take the binaries from the run that built them
+env:
+  W: /home/runner/work-valhalla
+  BINARIES_RUN: 51036925476
+jobs:
+  trail:
+    name: ${{ matrix.name }}
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: trail-utah, args: "utah 10657432" }
+          - { name: trail-new-hampshire, args: "new-hampshire 7300836" }
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/cache/restore@v4
+        with: { path: /home/runner/work-valhalla/data, key: extracts-261221, fail-on-cache-miss: true }
+      - uses: actions/download-artifact@v4
+        with: { name: build, path: bin, run-id: "${{ env.BINARIES_RUN }}", github-token: "${{ github.token }}" }
+      - run: |
+          curl -sSfL https://raw.githubusercontent.com/valhalla/valhalla/907fb2291e85db840052726b9359ee6e8b0f8c99/scripts/install-linux-deps.sh -o /tmp/deps.sh
+          bash /tmp/deps.sh > /tmp/deps.log 2>&1 || { tail -30 /tmp/deps.log; exit 1; }
+          sudo apt-get install -y -q time jq osmium-tool > /dev/null
+          pip install -q --break-system-packages osmium==4.4.0
+          tar -C $W -xzf bin/binaries.tgz
+      - run: bash trails/trail.sh ${{ matrix.args }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "${{ matrix.name }}", path: results }
