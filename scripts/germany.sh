@@ -8,5 +8,8 @@ for side in "$1" "$2"; do
   cp "$W/t_$side.log" "$OUT/germany-$side.log"
 done
 bash "$S/compare.sh" "$pbf" germany 3000 40
+rm -rf "$W"/t_*
 # the only stage that runs the relation script and parser
-bash "$S/time_builds.sh" "$pbf" 10 "$OUT/germany-relation-stage-times.csv" -s parserelations -e parserelations
+FIRST=$1 bash "$S/time_builds.sh" "$pbf" 10 "$OUT/germany-relation-stage-times.csv" -s parserelations -e parserelations
+# full builds again, the first round above had the other side start
+FIRST=$2 bash "$S/time_builds.sh" "$pbf" 3 "$OUT/germany-build-times.csv"

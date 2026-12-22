@@ -29,13 +29,19 @@ struct EdgeNet {
   uint64_t way;
 };
 
+// where the directed edges start. Computed because a tile can have no edges: Valhalla writes tiles
+// with only bins where the shape of an edge from another tile passes through (bin_tweeners).
+size_t edges_offset(const GraphTileHeader* header) {
+  return sizeof(GraphTileHeader) + header->nodecount() * sizeof(NodeInfo) +
+         header->transitioncount() * sizeof(NodeTransition);
+}
+
 // returns the bike network of each edge and blanks the fields that are allowed to differ
 std::vector<EdgeNet> take_networks(const fs::path& dir, const GraphId& id, std::vector<char>& bytes) {
   std::vector<EdgeNet> out;
   auto tile = GraphTile::Create(dir.string(), id);
   const auto* header = tile->header();
-  const size_t edges_at =
-      reinterpret_cast<const char*>(tile->directededge(0)) - reinterpret_cast<const char*>(header);
+  const size_t edges_at = edges_offset(header);
   std::set<size_t> infos;
   for (uint32_t i = 0; i < header->directededgecount(); ++i) {
     const auto* de = tile->directededge(i);
@@ -57,7 +63,42 @@ std::vector<EdgeNet> take_networks(const fs::path& dir, const GraphId& id, std::
   return out;
 }
 
+// Change three things in a tile set, for the self test: the speed of one edge, the bike network flag
+// of another edge and the last byte of a tile without edges.
+int tamper(const fs::path& dir) {
+  bool speed = false, flag = false, empty = false;
+  for (const auto& e : fs::recursive_directory_iterator(dir)) {
+    if (e.path().extension() != ".gph")
+      continue;
+    auto bytes = read(e.path());
+    const auto* header = reinterpret_cast<const GraphTileHeader*>(bytes.data());
+    auto* edges = reinterpret_cast<DirectedEdge*>(bytes.data() + edges_offset(header));
+    const uint32_t count = header->directededgecount();
+    if (!empty && count == 0) {
+      bytes.back() ^= 1;
+      empty = true;
+    } else if (!speed && count > 0) {
+      edges[count / 2].set_speed(edges[count / 2].speed() + 1);
+      speed = true;
+    } else if (!flag) {
+      for (uint32_t i = 0; i < count && !flag; ++i)
+        if (edges[i].bike_network()) {
+          edges[i].set_bike_network(false);
+          flag = true;
+        }
+      if (!flag)
+        continue;
+    } else {
+      continue;
+    }
+    std::ofstream(e.path(), std::ios::binary).write(bytes.data(), bytes.size());
+  }
+  return !(speed && flag && empty);
+}
+
 int main(int argc, char** argv) {
+  if (std::string(argv[1]) == "--tamper")
+    return tamper(argv[2]);
   const fs::path a = argv[1], b = argv[2];
   std::ofstream csv;
   if (argc > 3) {
@@ -69,18 +110,19 @@ int main(int argc, char** argv) {
     for (const auto& e : fs::recursive_directory_iterator(dir))
       if (e.path().extension() == ".gph")
         files->insert(fs::relative(e.path(), dir));
-  if (files_a != files_b) {
+  if (files_a != files_b || files_a.empty()) {
     std::cout << "different tile files\n";
     return 1;
   }
   uint64_t bytes_total = 0, edges = 0, in_network_a = 0, in_network_b = 0, changed = 0, lost = 0;
-  uint64_t other_tiles = 0, touched_tiles = 0, flag_vs_mask = 0;
+  uint64_t other_tiles = 0, touched_tiles = 0, flag_vs_mask = 0, no_edges = 0;
   std::map<std::pair<uint32_t, uint32_t>, uint64_t> transitions;
   for (const auto& f : files_a) {
     
     auto bytes_a = read(a / f), bytes_b = read(b / f);
     const GraphId id = reinterpret_cast<const GraphTileHeader*>(bytes_a.data())->graphid();
     bytes_total += bytes_a.size();
+    no_edges += reinterpret_cast<const GraphTileHeader*>(bytes_a.data())->directededgecount() == 0;
     const auto net_a = take_networks(a, id, bytes_a), net_b = take_networks(b, id, bytes_b);
     if (bytes_a != bytes_b) {
       ++other_tiles;
@@ -107,7 +149,7 @@ int main(int argc, char** argv) {
     }
     touched_tiles += touched;
   }
-  std::cout << "tiles: " << files_a.size() << " (" << bytes_total << " bytes)\n"
+  std::cout << "tiles: " << files_a.size() << " (" << bytes_total << " bytes), " << no_edges << " of them without edges\n"
             << "tiles with any difference outside the bike network fields: " << other_tiles << "\n"
             << "tiles with a changed bike network: " << touched_tiles << "\n"
             << "directed edges: " << edges << "\n"

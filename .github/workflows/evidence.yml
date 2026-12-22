@@ -5,9 +5,6 @@ on:
     paths: [scripts/**, "!scripts/full_tests.sh", .github/workflows/evidence.yml]
 permissions:
   contents: read
-concurrency:
-  group: tiles
-  cancel-in-progress: true
 env:
   W: /home/runner/work-valhalla
   PATCHED: origin/multi-value-routes
@@ -30,6 +27,8 @@ jobs:
       - uses: actions/checkout@v6
         with: { path: src, ref: multi-value-routes, fetch-depth: 0 }
       - run: cd src && ./scripts/install-linux-deps.sh > /tmp/deps.log 2>&1 || { tail -30 /tmp/deps.log; exit 1; }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/ccache, key: "ccache-${{ github.run_id }}", restore-keys: ccache- }
       - run: bash evidence/scripts/build.sh src
       - run: tar -C $W -czf binaries.tgz base patched compare_tiles valhalla_build_config
       - uses: actions/upload-artifact@v4
