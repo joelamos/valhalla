@@ -1,0 +1,5 @@
+relation 11277112 {"name": "Cinch Trail", "type": "route", "route": "foot;mtb", "network": "lwn"}, 2 different member ways
+upstream: 2 ways found for bicycles, 0 in a bike network, 0 in a mountain one
+patched: 2 ways found for bicycles, 2 in a bike network, 2 in a mountain one
+way 823495734, upstream: edge.bike_network false, edge_info.bike_network {"national": false, "regional": false, "local": false, "mountain": false}
+way 823495734, patched: edge.bike_network true, edge_info.bike_network {"national": false, "regional": false, "local": false, "mountain": true}

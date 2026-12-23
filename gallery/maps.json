@@ -1,0 +1,14 @@
+[
+  {"image": "../results/trails/bonneville-route.png", "draw": false, "extract": "utah", "trips": "mac/results/utah/utah-10657432-moved.json", "index": 5, "relations": [10657432], "title": "Bicycle route next to the Bonneville Shoreline Trail, Utah"},
+  {"image": "bonneville-ogden.png", "extract": "utah", "trips": "mac/results/utah/utah-moved.json", "index": 17, "relations": [10657432], "title": "Bonneville Shoreline Trail near Ogden, Utah"},
+  {"image": "bonneville-bountiful.png", "extract": "utah", "trips": "mac/results/utah/utah-10657432-moved.json", "index": 15, "relations": [10657432], "title": "Bonneville Shoreline Trail above Bountiful, Utah", "end": [24, 5]},
+  {"image": "cinch-trail.png", "extract": "utah", "trips": "mac/results/utah/utah-moved.json", "index": 8, "relations": [11277112], "title": "Cinch Trail, North Fork Park, Utah", "end": [-9, 7]},
+  {"image": "jolly-rand-trail.png", "extract": "new-hampshire", "trips": "mac/results/new-hampshire/new-hampshire-moved.json", "index": 97, "relations": [17155052], "title": "Jolly Rand Trail, Exeter, New Hampshire", "start": [-9, 7], "end": [-9, 7]},
+  {"image": "concord-lake-sunapee-rail-trail.png", "extract": "new-hampshire", "trips": "mac/results/new-hampshire/new-hampshire-7300836-moved.json", "index": 0, "relations": [7300836], "title": "Concord - Lake Sunapee Rail Trail, Concord, New Hampshire", "end": [9, -17]},
+  {"image": "broken-boulder-trail.png", "extract": "new-hampshire", "trips": "mac/results/new-hampshire/new-hampshire-moved.json", "index": 4, "relations": [11687988], "title": "Broken Boulder Trail, Bear Brook State Park"},
+  {"image": "hall-mountain-marsh-trail.png", "extract": "new-hampshire", "trips": "mac/results/new-hampshire/new-hampshire-moved.json", "index": 99, "relations": [11687989, 13124907], "title": "Hall Mountain Marsh Trail, Bear Brook State Park", "start": [-9, 5], "end": [-9, 7]},
+  {"image": "ochsenweg.png", "extract": "germany", "trips": "mac/results/germany/germany-moved.json", "index": 153, "relations": [1661796], "title": "Ochsenweg, Exkurs Ochsenschleichweg, Schleswig-Holstein", "end": [-9, 7]},
+  {"image": "riederinger-rundn.png", "extract": "germany", "trips": "mac/results/germany/germany-moved.json", "index": 9, "relations": [4217868], "title": "Riederinger Rundn near Riedering, Bavaria"},
+  {"image": "naturpalette.png", "extract": "germany", "trips": "mac/results/germany/germany-moved.json", "index": 133, "relations": [8859310], "title": "Naturpalette near Breitbrunn am Chiemsee, Bavaria", "start": [-9, 7]},
+  {"image": "dallgow-doeberitz.png", "extract": "germany", "trips": "mac/results/germany/germany-moved.json", "index": 13, "relations": [14361206], "title": "750 Jahre Dallgow-Döberitz, Brandenburg", "end": [9, -17]}
+]

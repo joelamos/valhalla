@@ -1,0 +1,5 @@
+relation 13124907 {"name": "Ferret Trail", "type": "route", "route": "hiking;mtb", "network": "lwn;lcn"}, 4 different member ways
+upstream: 4 ways found for bicycles, 0 in a bike network, 0 in a mountain one
+patched: 4 ways found for bicycles, 4 in a bike network, 4 in a mountain one
+way 220551341, upstream: edge.bike_network false, edge_info.bike_network {"national": false, "regional": false, "local": false, "mountain": false}
+way 220551341, patched: edge.bike_network true, edge_info.bike_network {"national": false, "regional": false, "local": false, "mountain": true}

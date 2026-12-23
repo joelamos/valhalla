@@ -1,0 +1,5 @@
+relation 8859310 {"name": "Naturpalette", "type": "route", "route": "bicycle;hiking", "network": "lcn"}, 176 different member ways
+upstream: 176 ways found for bicycles, 125 in a bike network, 109 in a local one
+patched: 176 ways found for bicycles, 176 in a bike network, 176 in a local one
+way 10060245, upstream: edge.bike_network false, edge_info.bike_network {"national": false, "regional": false, "local": false, "mountain": false}
+way 10060245, patched: edge.bike_network true, edge_info.bike_network {"national": false, "regional": false, "local": true, "mountain": false}

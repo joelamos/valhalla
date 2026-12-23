@@ -32,6 +32,8 @@ The 6 ways are also in other relations with single values. Bicycle costing prefe
 
 ![Two bicycle routes north of Salt Lake City. Upstream's follows streets, the patched one follows the trail.](results/trails/bonneville-route.png)
 
+[More before-and-after maps](gallery/README.md) from Utah, New Hampshire and Germany.
+
 ## Three more trails checked with `/locate`
 
 These checks ran in an Ubuntu 24.04 ARM container on a Mac with the same Linux binaries as above. [networks.sh](trails/networks.sh) takes a section around each trail from the 2026-12-21 Geofabrik extracts of Utah, New Hampshire and Schleswig-Holstein. Each section contains every member way of the relation.

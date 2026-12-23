@@ -1,0 +1,14 @@
+image,relation,name,route,network,km_before,km_after
+../results/trails/bonneville-route.png,10657432,Bonneville Shoreline Trail,bicycle;foot,rcn;rwn,0.7,3.5
+bonneville-ogden.png,10657432,Bonneville Shoreline Trail,bicycle;foot,rcn;rwn,1.1,6.5
+bonneville-bountiful.png,10657432,Bonneville Shoreline Trail,bicycle;foot,rcn;rwn,0.0,6.9
+cinch-trail.png,11277112,Cinch Trail,foot;mtb,lwn,0.0,1.7
+jolly-rand-trail.png,17155052,Jolly Rand Trail,bicycle;hiking,lcn,0.6,1.8
+concord-lake-sunapee-rail-trail.png,7300836,Concord - Lake Sunapee Rail Trail,foot;bicycle,rcn;rwn,0.1,0.7
+broken-boulder-trail.png,11687988,Broken Boulder Trail,hiking;mtb,lwn;lcn,0.0,3.3
+hall-mountain-marsh-trail.png,11687989,Hall Mountain Marsh Trail,hiking;mtb,lwn,0.0,2.2
+hall-mountain-marsh-trail.png,13124907,Ferret Trail,hiking;mtb,lwn;lcn,0.0,0.4
+ochsenweg.png,1661796,"Ochsenweg, Exkurs Ochsenschleichweg",bicycle,lcn;lwn,0.3,2.5
+riederinger-rundn.png,4217868,Riederinger Rundn,bicycle;hiking,lcn;lwn,1.4,3.5
+naturpalette.png,8859310,Naturpalette,bicycle;hiking,lcn,0.0,1.3
+dallgow-doeberitz.png,14361206,750 Jahre Dallgow-Döberitz,bicycle;hiking,lcn,0.7,1.4

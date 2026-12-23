@@ -1,0 +1,5 @@
+relation 4217868 {"name": "Riederinger Rundn", "type": "route", "route": "bicycle;hiking", "network": "lcn;lwn"}, 184 different member ways
+upstream: 183 ways found for bicycles, 76 in a bike network, 70 in a local one
+patched: 183 ways found for bicycles, 183 in a bike network, 183 in a local one
+way 11142320, upstream: edge.bike_network false, edge_info.bike_network {"national": false, "regional": false, "local": false, "mountain": false}
+way 11142320, patched: edge.bike_network true, edge_info.bike_network {"national": false, "regional": false, "local": true, "mountain": false}

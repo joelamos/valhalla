@@ -1,0 +1,5 @@
+relation 17155052 {"name": "Jolly Rand Trail", "type": "route", "route": "bicycle;hiking", "network": "lcn"}, 21 different member ways
+upstream: 21 ways found for bicycles, 0 in a bike network, 0 in a local one
+patched: 21 ways found for bicycles, 21 in a bike network, 21 in a local one
+way 543993897, upstream: edge.bike_network false, edge_info.bike_network {"national": false, "regional": false, "local": false, "mountain": false}
+way 543993897, patched: edge.bike_network true, edge_info.bike_network {"national": false, "regional": false, "local": true, "mountain": false}

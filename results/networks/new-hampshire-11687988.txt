@@ -1,0 +1,5 @@
+relation 11687988 {"name": "Broken Boulder Trail", "type": "route", "route": "hiking;mtb", "network": "lwn;lcn"}, 6 different member ways
+upstream: 6 ways found for bicycles, 0 in a bike network, 0 in a mountain one
+patched: 6 ways found for bicycles, 6 in a bike network, 6 in a mountain one
+way 220551346, upstream: edge.bike_network false, edge_info.bike_network {"national": false, "regional": false, "local": false, "mountain": false}
+way 220551346, patched: edge.bike_network true, edge_info.bike_network {"national": false, "regional": false, "local": false, "mountain": true}

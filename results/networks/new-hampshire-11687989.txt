@@ -1,0 +1,5 @@
+relation 11687989 {"name": "Hall Mountain Marsh Trail", "type": "route", "route": "hiking;mtb", "network": "lwn"}, 3 different member ways
+upstream: 3 ways found for bicycles, 0 in a bike network, 0 in a mountain one
+patched: 3 ways found for bicycles, 3 in a bike network, 3 in a mountain one
+way 292748720, upstream: edge.bike_network false, edge_info.bike_network {"national": false, "regional": false, "local": false, "mountain": false}
+way 292748720, patched: edge.bike_network true, edge_info.bike_network {"national": false, "regional": false, "local": false, "mountain": true}

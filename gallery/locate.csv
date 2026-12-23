@@ -1,0 +1,12 @@
+relation,name,network,ways,found,before,after,changed_ways,changed_not_found,results
+1661796,"Ochsenweg, Exkurs Ochsenschleichweg",local,82,82,29,82,53,0,mac/results/germany/1661796.csv
+4217868,Riederinger Rundn,local,184,183,70,183,114,1,results/networks/germany-4217868.csv
+8859310,Naturpalette,local,176,176,109,176,67,0,results/networks/germany-8859310.csv
+14361206,750 Jahre Dallgow-Döberitz,local,133,123,7,123,126,10,results/networks/germany-14361206.csv
+7300836,Concord - Lake Sunapee Rail Trail,regional,21,21,0,21,21,0,mac/results/new-hampshire/7300836.csv
+11687988,Broken Boulder Trail,mountain,6,6,0,6,6,0,results/networks/new-hampshire-11687988.csv
+11687989,Hall Mountain Marsh Trail,mountain,3,3,0,3,3,0,results/networks/new-hampshire-11687989.csv
+13124907,Ferret Trail,mountain,4,4,0,4,4,0,results/networks/new-hampshire-13124907.csv
+17155052,Jolly Rand Trail,local,21,21,0,21,21,0,results/networks/new-hampshire-17155052.csv
+10657432,Bonneville Shoreline Trail,regional,561,546,6,546,554,14,mac/results/utah/10657432.csv
+11277112,Cinch Trail,mountain,2,2,0,2,2,0,results/networks/utah-11277112.csv
