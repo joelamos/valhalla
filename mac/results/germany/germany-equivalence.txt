@@ -1,0 +1,9 @@
+12 relations replaced by 25, new ids from 23142344
+tiles: 1151 (5281864880 bytes), 218 of them without edges
+tiles with any difference outside the bike network fields: 0
+tiles with a changed bike network: 0
+directed edges: 61655428
+in a bike network: 4578718 -> 4578718
+edges with a changed bike network: 0
+edges that lost a network: 0
+edges where flag and mask disagree: 186641 -> 186641

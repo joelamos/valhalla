@@ -1,0 +1,3 @@
+12000 distinct requests, 11981 routed by both, 19 same error code on both
+197 changed paths
+6138 lower costs, 1 higher cost

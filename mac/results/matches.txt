@@ -7,3 +7,8 @@ Match new-hampshire/changes.csv new-hampshire/new-hampshire-changed.csv
 Match new-hampshire/new-hampshire-moved.json new-hampshire/new-hampshire-moved.json
 Match new-hampshire/new-hampshire-7300836-moved.json trails/new-hampshire-7300836-moved.json
 Match new-hampshire/13124677.csv networks/new-hampshire-13124677.csv
+Match germany/changes.csv germany/germany-changed.csv
+Match germany/fixed-changes.csv germany/germany-changed.csv
+Match germany/germany-moved.json germany/germany-moved.json
+Match germany/1661796.csv networks/schleswig-holstein-1661796.csv
+Match 197 changed paths and costs in the 12,000-request workload

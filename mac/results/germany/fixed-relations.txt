@@ -1,0 +1,22 @@
+route and network values of the relations with a list:
+      3 route=foot;bicycle network=None
+      2 route=bicycle;hiking network=lcn;lwn
+      2 route=bicycle;hiking network=lcn
+      1 route=bicycle;foot network=None
+      1 route=bicycle network=lcn;lwn
+      1 route=bicycle;inline_skates;hiking network=lcn
+      1 route=hiking;foot;bicycle network=None
+      1 route=hiking;bicycle network=lwn;lcn
+relations with a list that give a bike network: 7 of 12
+changed shortcut edges: 12, 0 of them lost a network
+changed ways: 377, not in such a relation: 0
+changed edges with another result than the tags call for: 0
+member ways without a change: 316, 265 of them already had these networks from single-value relations
+changed ways that share an id with a node or relation member: 0
+   (1661796, 'Ochsenweg, Exkurs Ochsenschleichweg', 'bicycle', 'lcn;lwn', 4, 83)
+   (3758323, 'Bornhorst pur', 'bicycle;inline_skates;hiking', 'lcn', 4, 70)
+   (4217868, 'Riederinger Rundn', 'bicycle;hiking', 'lcn;lwn', 4, 187)
+   (8859310, 'Naturpalette', 'bicycle;hiking', 'lcn', 4, 193)
+   (12916790, 'Riederinger Rundn - optionale Abkürzungen', 'bicycle;hiking', 'lcn;lwn', 4, 20)
+   (14361206, '750 Jahre Dallgow-Döberitz', 'bicycle;hiking', 'lcn', 4, 153)
+   (15754586, 'La Carrière de la Kreuzheck', 'hiking;bicycle', 'lwn;lcn', 4, 62)

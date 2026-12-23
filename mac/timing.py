@@ -20,8 +20,9 @@ cmd = ['python3', str(work/'valhalla_build_config'), '--mjolnir-tile-dir', str(t
 cfg = json.loads(subprocess.check_output(cmd,stderr=subprocess.DEVNULL))
 cfg['mjolnir']['concurrency'] = 4
 config.write_text(json.dumps(cfg))
+build_pairs = 1 if sys.argv[1] == 'germany' else 6
 for stage, count, args in [('relations',20,['-s','parserelations','-e','parserelations']),
-                           ('full',6,[])]:
+                           ('full',build_pairs,[])]:
     if len(sys.argv) > 2 and stage != sys.argv[2]:
         continue
     snapshot = work / 'metadata'

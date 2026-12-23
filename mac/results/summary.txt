@@ -26,3 +26,21 @@ utah
   max tmpfs use (bytes): 2006290432
  route-times: 8 pairs
   ms_per_route  base 4.861 (4.781 to 5.476)  patched 5.042 (4.657 to 5.349)  paired % -1.630 (-5.542 to 8.089)
+germany
+ relations: 20 pairs
+  wall_s  base 13.808 (12.699 to 36.222)  patched 14.393 (13.042 to 27.067)  paired % 2.486 (-25.274 to 16.271)
+  cpu_s  base 47.125 (43.470 to 105.220)  patched 48.620 (44.570 to 85.620)  paired % 1.370 (-18.628 to 16.132)
+  peak_anon_kib  base 519870.000 (506912.000 to 565512.000)  patched 518784.000 (510848.000 to 571492.000)  paired % -0.615 (-7.044 to 10.043)
+ full: 1 pair
+  wall_s  base 2800.767 (2800.767 to 2800.767)  patched 1378.052 (1378.052 to 1378.052)  paired % -50.797 (-50.797 to -50.797)
+  cpu_s  base 5043.920 (5043.920 to 5043.920)  patched 2826.650 (2826.650 to 2826.650)  paired % -43.959 (-43.959 to -43.959)
+  peak_anon_kib  base 6804600.000 (6804600.000 to 6804600.000)  patched 5703936.000 (5703936.000 to 5703936.000)  paired % -16.175 (-16.175 to -16.175)
+  tile_bytes base: 5281864880 to 5281864880
+  tile_bytes patched: 5281864880 to 5281864880
+  max Docker filesystem use (bytes): 28729085952
+ route-times: 8 pairs
+  ms_per_route  base 3.943 (3.793 to 4.315)  patched 3.941 (3.835 to 4.259)  paired % -0.450 (-2.614 to 4.358)
+two-state workload: 4 pairs
+  batch_s  base 15.036 (14.190 to 15.817)  patched 14.915 (13.905 to 16.101)  paired % -0.344 (-3.458 to 2.615)
+  median_ms  base 21.609 (20.770 to 22.263)  patched 21.162 (20.369 to 22.748)  paired % -0.802 (-4.300 to 2.178)
+  p95_ms  base 50.866 (46.087 to 57.311)  patched 49.607 (46.204 to 53.312)  paired % -2.289 (-12.415 to 6.364)

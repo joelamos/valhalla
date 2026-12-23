@@ -17,7 +17,8 @@ done
 ctr=valhalla-state-e6436e9
 localdir=$(mktemp -d)
 trap 'rm -rf "$localdir"' EXIT
-cp "$here/"*.sh "$here/timing.py" "$localdir/"
+cp "$here/"*.sh "$here/timing.py" "$here/guard.py" "$here/workload.py" "$localdir/"
+git -C "$repo" show "$patched:run_route_scripts/run_with_server.py" > "$localdir/run_with_server.py"
 for path in lua/graph.lua src/mjolnir/pbfgraphparser.cc test/gurka/test_bike_network.cc; do
     git -C "$repo" show "$patched:$path" > "$localdir/$(basename "$path")"
 done
@@ -35,4 +36,11 @@ git -C "$repo" archive "$base" | docker exec -i "$ctr" tar -xf - -C /work/src
 docker exec "$ctr" bash /local/build.sh
 docker exec "$ctr" bash /local/verify.sh
 bash "$here/sequence.sh"
+if [[ ${4:-} == --germany ]]; then
+    docker exec "$ctr" mkdir -p /country
+    docker exec "$ctr" python3 /local/guard.py bash /local/germany-fetch.sh
+    bash "$here/country-sequence.sh"
+fi
+docker exec "$ctr" bash /local/workload-build.sh
+docker exec "$ctr" bash /local/workload-run.sh
 python3 "$here/summary.py" "$out"

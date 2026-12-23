@@ -1,0 +1,18 @@
+2026-12-23 03:11:44.557846677 [INFO] Running valhalla_build_tiles with 4 thread(s).
+2026-12-23 03:11:44.557889969 [INFO] Start stage = parserelations End stage = parserelations
+2026-12-23 03:11:44.559944052 [INFO] Read OSMData from temp files
+2026-12-23 03:11:44.832471261 [INFO] Done
+2026-12-23 03:11:44.832496386 [TIMING] src/mjolnir/osmdata.cc::read_from_temp_files took 0s
+2026-12-23 03:11:44.832519094 [INFO] Parsing files for relations: /country/data/germany-261221.osm.pbf
+2026-12-23 03:11:44.832648677 [INFO] Parsing relations...
+2026-12-23 03:11:57.046007419 [INFO] skipping restriction with vias > the max allowed.  OSMID: 12421749
+2026-12-23 03:11:57.870694086 [INFO] Finished with 143690 simple turn restrictions
+2026-12-23 03:11:57.870798294 [INFO] Finished with 0 lane connections
+2026-12-23 03:11:57.873062461 [INFO] Sorting complex restrictions by from id...
+2026-12-23 03:11:57.874497128 [INFO] Sorting complex restrictions by to id...
+2026-12-23 03:11:57.876446919 [INFO] Finished
+2026-12-23 03:11:57.877338794 [TIMING] src/mjolnir/pbfgraphparser.cc::ParseRelations took 13s
+2026-12-23 03:11:57.877400919 [INFO] Write OSMData to temp files
+2026-12-23 03:11:58.240879253 [INFO] Done
+2026-12-23 03:11:58.240902920 [TIMING] src/mjolnir/osmdata.cc::write_to_temp_files took 0s
+2026-12-23 03:11:58.628724961 [TIMING] src/mjolnir/util.cc::build_tile_set took 14s

@@ -21,14 +21,15 @@ def report(rows, key, scale=1):
 
 def summarize(directory):
     print(directory.name)
-    for group, expected in [("relations", 20), ("full", 6), ("route-times", 8)]:
+    builds = 1 if directory.name == "germany" else 6
+    for group, expected in [("relations", 20), ("full", builds), ("route-times", 8)]:
         with (directory / (group + ".csv")).open() as csv_in:
             rows = list(csv.DictReader(csv_in))
         assert len(rows) == 2 * expected
         for i, row in enumerate(rows):
             assert int(row["round"]) == 1 + i // 2
             assert row["side"] == ("base" if i % 4 in (0, 3) else "patched")
-        print(f" {group}: {expected} pairs")
+        print(f" {group}: {expected} pair" + ("s" if expected > 1 else ""))
         if group == "route-times":
             report(rows, "ms_per_route")
         else:
@@ -39,8 +40,24 @@ def summarize(directory):
                 for side in ("base", "patched"):
                     sizes = [int(row["tile_bytes"]) for row in rows if row["side"] == side]
                     print(f"  tile_bytes {side}: {min(sizes)} to {max(sizes)}")
-                print("  max tmpfs use (bytes):", max(int(r["peak_work_bytes"]) for r in rows))
+                fs = "Docker filesystem" if directory.name == "germany" else "tmpfs"
+                print(f"  max {fs} use (bytes):", max(int(r["peak_work_bytes"]) for r in rows))
 
 if __name__ == "__main__":
     for state in ("new-hampshire", "utah"):
         summarize(Path(sys.argv[1]) / state)
+    if (Path(sys.argv[1]) / "germany").is_dir():
+        summarize(Path(sys.argv[1]) / "germany")
+
+    workload = Path(sys.argv[1]) / "workload" / "times.csv"
+    if workload.is_file():
+        with workload.open() as stream:
+            rows = list(csv.DictReader(stream))
+        assert len(rows) == 8
+        for i, row in enumerate(rows):
+            assert int(row["round"]) == 1 + i // 2
+            assert row["side"] == ("base" if i % 4 in (0, 3) else "patched")
+            assert int(row["requests"]) == 12000 and int(row["routed"]) > 10000
+        print("two-state workload: 4 pairs")
+        for key in ("batch_s", "median_ms", "p95_ms"):
+            report(rows, key)

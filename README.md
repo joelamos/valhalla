@@ -2,7 +2,7 @@
 
 Test results for a change that makes Valhalla read `route=bicycle;foot` + `network=rcn;rwn` on one relation like the two separate relations `bicycle`/`rcn` and `foot`/`rwn`.
 
-[New Hampshire and Utah results for the current patch, `e6436e9`](mac/), include the rerun on an Apple M3 Mac. The results below, including Germany and the full Linux test suite, are for the earlier revision `16c480d`.
+The [Mac rerun for `e6436e9`](mac/) covers New Hampshire, Utah and Germany, including a 12,000-request test using Valhalla’s own runner. The results below, including the full Linux test suite, are for the earlier revision `16c480d`.
 
 | | |
 | --- | --- |
